@@ -7653,7 +7653,6 @@ local-zone: "221vhw1.shop" always_refuse
 local-zone: "221vin.com" always_refuse
 local-zone: "221war.tokyo" always_refuse
 local-zone: "221x38.cyou" always_refuse
-local-zone: "222-t.com" always_refuse
 local-zone: "222.142.183.194" always_refuse
 local-zone: "222.5634111.com" always_refuse
 local-zone: "22222hb.com" always_refuse
@@ -36116,6 +36115,7 @@ local-zone: "aimnsl.tokyo" always_refuse
 local-zone: "aimode-pa.googleapis.com" always_refuse
 local-zone: "aimode.google.com" always_refuse
 local-zone: "aimode.googleapis.com" always_refuse
+local-zone: "aimodeling.com" always_refuse
 local-zone: "aimodels.fyi" always_refuse
 local-zone: "aimodels.org" always_refuse
 local-zone: "aimojo.io" always_refuse
@@ -37862,7 +37862,6 @@ local-zone: "allergiker-urlaub.buzz" always_refuse
 local-zone: "allergocover.care" always_refuse
 local-zone: "allergy-relief-guide.info" always_refuse
 local-zone: "allerhand-md.de" always_refuse
-local-zone: "allerleitrendshop.de" always_refuse
 local-zone: "allerockgunho.tk" always_refuse
 local-zone: "alleroed-mc.dk" always_refuse
 local-zone: "allerterre.site" always_refuse
@@ -81099,7 +81098,6 @@ local-zone: "chilviebuydenmay.tk" always_refuse
 local-zone: "chilwiribowhoufan.cf" always_refuse
 local-zone: "chimacakara.ga" always_refuse
 local-zone: "chimavolthengerp.tk" always_refuse
-local-zone: "chimballsas.com" always_refuse
 local-zone: "chimedaful.tk" always_refuse
 local-zone: "chimembtalisboi.ml" always_refuse
 local-zone: "chimeneasyaccesorios.es" always_refuse
@@ -95994,7 +95992,6 @@ local-zone: "crypsoftremlilipop.tk" always_refuse
 local-zone: "cryptaloot.pro" always_refuse
 local-zone: "crypteo.io" always_refuse
 local-zone: "crypticrealm.com" always_refuse
-local-zone: "crypto-bulot.com" always_refuse
 local-zone: "crypto-currency-exchanges.trade" always_refuse
 local-zone: "crypto-institute.com" always_refuse
 local-zone: "crypto-loot.com" always_refuse
@@ -109510,7 +109507,6 @@ local-zone: "divorcepetition.xyz" always_refuse
 local-zone: "divorceresentmentconsists.com" always_refuse
 local-zone: "divorcesailing.com" always_refuse
 local-zone: "divorcioenciudadreal.es" always_refuse
-local-zone: "divorion.com" always_refuse
 local-zone: "divtgt.tokyo" always_refuse
 local-zone: "divxland.org" always_refuse
 local-zone: "divxlemaces.tk" always_refuse
@@ -247932,7 +247928,6 @@ local-zone: "novalyxlabsfr.fr" always_refuse
 local-zone: "novambients.de" always_refuse
 local-zone: "novamenstruhilfe.de" always_refuse
 local-zone: "novamindgames.com" always_refuse
-local-zone: "novando.de" always_refuse
 local-zone: "novanw.net" always_refuse
 local-zone: "novaoutletshopcheckout.online" always_refuse
 local-zone: "novaoutletshopcheckout.site" always_refuse
@@ -263872,7 +263867,6 @@ local-zone: "patagoniafrance.fr" always_refuse
 local-zone: "patagoniamagasinfrance.fr" always_refuse
 local-zone: "patagoniaoutlet.fr" always_refuse
 local-zone: "patagoniaoutletfrance.fr" always_refuse
-local-zone: "patagoniasat.at" always_refuse
 local-zone: "patagoniasparis.fr" always_refuse
 local-zone: "patagsfulteno.tk" always_refuse
 local-zone: "patalcatanu.ga" always_refuse
@@ -351257,6 +351251,7 @@ local-zone: "trade-call.com" always_refuse
 local-zone: "trade-forex-online.space" always_refuse
 local-zone: "trade-industry.eu" always_refuse
 local-zone: "trade-money.cam" always_refuse
+local-zone: "trade-pro.io" always_refuse
 local-zone: "trade-republic-france.fr" always_refuse
 local-zone: "trade-shop.online" always_refuse
 local-zone: "trade-x.net" always_refuse
@@ -395952,7 +395947,6 @@ local-zone: "xxxxcams.xyz" always_refuse
 local-zone: "xxxxclipblog.agency" always_refuse
 local-zone: "xxxxcumwap.buzz" always_refuse
 local-zone: "xxxxhereforum.buzz" always_refuse
-local-zone: "xxxxlutz.shop" always_refuse
 local-zone: "xxxxnewsxcams.xyz" always_refuse
 local-zone: "xxxxnxxhd.agency" always_refuse
 local-zone: "xxxxredhorny.agency" always_refuse
@@ -407044,6 +407038,7 @@ local-zone: "zigb41d.work" always_refuse
 local-zone: "zigcynacomta.tk" always_refuse
 local-zone: "zigggastclapavexib.tk" always_refuse
 local-zone: "ziggssanchintvani.tk" always_refuse
+local-zone: "zignalor.at" always_refuse
 local-zone: "zigoko.bar" always_refuse
 local-zone: "zigora.tokyo" always_refuse
 local-zone: "zigsai.bar" always_refuse
