@@ -40365,7 +40365,6 @@ local-zone: "americantestbakery.com" always_refuse
 local-zone: "americantouqrister.cf" always_refuse
 local-zone: "americantundrashepherd.com" always_refuse
 local-zone: "americanunfinished.com" always_refuse
-local-zone: "americanvintagestore.de" always_refuse
 local-zone: "americanwebhost26sjq2fi.biz" always_refuse
 local-zone: "americanwebhostdsrz92dd.biz" always_refuse
 local-zone: "americanwingsnorcross.com" always_refuse
@@ -49357,7 +49356,6 @@ local-zone: "autohjornet-jelling.dk" always_refuse
 local-zone: "autohuset-skjoldgaard.dk" always_refuse
 local-zone: "autoimmun-wende.de" always_refuse
 local-zone: "autoina.eu" always_refuse
-local-zone: "autoingenieurbereich.com" always_refuse
 local-zone: "autoinnendesign.com" always_refuse
 local-zone: "autoinquirer.com" always_refuse
 local-zone: "autoinsuranceintexasquotes.buzz" always_refuse
@@ -49434,7 +49432,6 @@ local-zone: "autosabio.es" always_refuse
 local-zone: "autosalon-kl.de" always_refuse
 local-zone: "autosbios.com" always_refuse
 local-zone: "autoscaut24.fr" always_refuse
-local-zone: "autoscentral.eu" always_refuse
 local-zone: "autoscount.fr" always_refuse
 local-zone: "autoscvout24.de" always_refuse
 local-zone: "autoseeders.com" always_refuse
@@ -125938,7 +125935,6 @@ local-zone: "esfaustatneyka.tk" always_refuse
 local-zone: "esfeimicso.gq" always_refuse
 local-zone: "esfidowncelo.ml" always_refuse
 local-zone: "esfikeetusouthsu.tk" always_refuse
-local-zone: "esfimeqss.cfd" always_refuse
 local-zone: "esfliberniifin.tk" always_refuse
 local-zone: "esflicenny.gq" always_refuse
 local-zone: "esflu.bar" always_refuse
@@ -162216,7 +162212,6 @@ local-zone: "harley-davidson-ticino.ch" always_refuse
 local-zone: "harleydavidson-france.fr" always_refuse
 local-zone: "harleydavidson-shop.fr" always_refuse
 local-zone: "harleydavidson-store.fr" always_refuse
-local-zone: "harleydavidsondeutschland.de" always_refuse
 local-zone: "harleydavidsons.at" always_refuse
 local-zone: "harleydavidsons.fr" always_refuse
 local-zone: "harleyknights.dk" always_refuse
@@ -174192,7 +174187,6 @@ local-zone: "icmohucktife.ml" always_refuse
 local-zone: "icmoidesposafic.tk" always_refuse
 local-zone: "icmosiniwheelloa.cf" always_refuse
 local-zone: "icmsblhjn.xyz" always_refuse
-local-zone: "icmswisscs.com" always_refuse
 local-zone: "icmtie3.cyou" always_refuse
 local-zone: "icmtrading.com" always_refuse
 local-zone: "icmuna.cyou" always_refuse
@@ -177130,7 +177124,6 @@ local-zone: "immediate-alpha.com" always_refuse
 local-zone: "immediate-avage.co" always_refuse
 local-zone: "immediate-bitcoin.com" always_refuse
 local-zone: "immediate-connect.com" always_refuse
-local-zone: "immediate-coraldex.com" always_refuse
 local-zone: "immediate-growth.com" always_refuse
 local-zone: "immediate-momentum.com" always_refuse
 local-zone: "immediate-thorenext.com" always_refuse
@@ -193256,7 +193249,6 @@ local-zone: "kamagraman.cz" always_refuse
 local-zone: "kamagraobchod.com" always_refuse
 local-zone: "kamagraobchod.cz" always_refuse
 local-zone: "kamagraonline.fr" always_refuse
-local-zone: "kamagraonline.sk" always_refuse
 local-zone: "kamagrapreis.de" always_refuse
 local-zone: "kamagraprodej.com" always_refuse
 local-zone: "kamagrashop.online" always_refuse
@@ -193722,6 +193714,7 @@ local-zone: "katehopefully.com" always_refuse
 local-zone: "katekyo.info" always_refuse
 local-zone: "katerterssubgdins.gq" always_refuse
 local-zone: "kateshopping.shop" always_refuse
+local-zone: "katespade-fr.fr" always_refuse
 local-zone: "katespade-france.fr" always_refuse
 local-zone: "katespadefrance.fr" always_refuse
 local-zone: "katespadeoutletfrance.fr" always_refuse
@@ -221588,7 +221581,6 @@ local-zone: "market2trade.com" always_refuse
 local-zone: "marketbarogmbh.de" always_refuse
 local-zone: "marketbistrita.ro" always_refuse
 local-zone: "marketbreakstate.biz" always_refuse
-local-zone: "marketct.com" always_refuse
 local-zone: "marketestablish.biz" always_refuse
 local-zone: "marketfinances.xyz" always_refuse
 local-zone: "marketfy.de" always_refuse
@@ -252498,7 +252490,6 @@ local-zone: "offers4tc.net" always_refuse
 local-zone: "offersaccount.site" always_refuse
 local-zone: "offersgrabber.com" always_refuse
 local-zone: "offersnetco.xyz" always_refuse
-local-zone: "offerstylehome.com" always_refuse
 local-zone: "offersweekstrong.rest" always_refuse
 local-zone: "offertediprimavera.it" always_refuse
 local-zone: "offertefantastiche.eu" always_refuse
@@ -256671,6 +256662,7 @@ local-zone: "orange-entreprise.fr" always_refuse
 local-zone: "orange-erreur-paiement.fr" always_refuse
 local-zone: "orange-esim.fr" always_refuse
 local-zone: "orange-espace-client.fr" always_refuse
+local-zone: "orange-ext.fr" always_refuse
 local-zone: "orange-facturation.fr" always_refuse
 local-zone: "orange-facture.fr" always_refuse
 local-zone: "orange-france.fr" always_refuse
@@ -262860,6 +262852,7 @@ local-zone: "parfuemerie-harbeck.fr" always_refuse
 local-zone: "parfum-luxe.fr" always_refuse
 local-zone: "parfume.xyz" always_refuse
 local-zone: "parfumly.com" always_refuse
+local-zone: "parfumoinscher.fr" always_refuse
 local-zone: "parfumoutlet.fr" always_refuse
 local-zone: "parfumpariis.fr" always_refuse
 local-zone: "parfumsetcosmetiques.fr" always_refuse
@@ -270987,6 +270980,7 @@ local-zone: "playstarcasino.fr" always_refuse
 local-zone: "playstation-boome.myshopify.com" always_refuse
 local-zone: "playstation5.fr" always_refuse
 local-zone: "playstationgamer.buzz" always_refuse
+local-zone: "playstationinternational.fr" always_refuse
 local-zone: "playstationn.fr" always_refuse
 local-zone: "playstationnetwork.fr" always_refuse
 local-zone: "playstations-sony.fr" always_refuse
@@ -306253,6 +306247,7 @@ local-zone: "salomonhungary.net" always_refuse
 local-zone: "salomonmarseille.fr" always_refuse
 local-zone: "salomonoutlet.fr" always_refuse
 local-zone: "salomonoutletgermany.de" always_refuse
+local-zone: "salomonoutletireland.com" always_refuse
 local-zone: "salomonoutletstoresusa.com" always_refuse
 local-zone: "salomonparis.fr" always_refuse
 local-zone: "salomonparismagasin.fr" always_refuse
@@ -324262,6 +324257,7 @@ local-zone: "spittactnutwork.tk" always_refuse
 local-zone: "spitunintabulk.ga" always_refuse
 local-zone: "spitwhesubsandcons.tk" always_refuse
 local-zone: "spitzelberg-buam.de" always_refuse
+local-zone: "spitzhunde.de" always_refuse
 local-zone: "spizarniaormianskiej.pl" always_refuse
 local-zone: "spizortreachad.tk" always_refuse
 local-zone: "spjiica.cyou" always_refuse
@@ -349708,6 +349704,7 @@ local-zone: "topikcn.net" always_refuse
 local-zone: "topikgo.com" always_refuse
 local-zone: "topikwear.com" always_refuse
 local-zone: "topiky.com" always_refuse
+local-zone: "topillstore.com" always_refuse
 local-zone: "topinambou.xyz" always_refuse
 local-zone: "topincome67lcuhnq.info" always_refuse
 local-zone: "topinralo.cf" always_refuse
@@ -349783,7 +349780,6 @@ local-zone: "topphiechesamen.ml" always_refuse
 local-zone: "topplistheopabeli.gq" always_refuse
 local-zone: "topplumbersnearby.club" always_refuse
 local-zone: "topproducer.xyz" always_refuse
-local-zone: "topproizvodi.eu" always_refuse
 local-zone: "topproncicoterf.tk" always_refuse
 local-zone: "topptecartica.cf" always_refuse
 local-zone: "topptingromujltoha.tk" always_refuse
