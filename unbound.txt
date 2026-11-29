@@ -38324,6 +38324,7 @@ local-zone: "alpatdispsandganet.gq" always_refuse
 local-zone: "alpatubelllen.cf" always_refuse
 local-zone: "alpauhiggting.tk" always_refuse
 local-zone: "alpaysiometfia.ml" always_refuse
+local-zone: "alpbeat.com" always_refuse
 local-zone: "alpebitwara.cf" always_refuse
 local-zone: "alpecfedisvu.cf" always_refuse
 local-zone: "alpeconbewin.cf" always_refuse
@@ -60836,6 +60837,7 @@ local-zone: "bitcoin-pocket.eu" always_refuse
 local-zone: "bitcoin-shop.ro" always_refuse
 local-zone: "bitcoin-xact.fr" always_refuse
 local-zone: "bitcoin.com" always_refuse
+local-zone: "bitcoin360ai.com" always_refuse
 local-zone: "bitcoinblackfriday.com" always_refuse
 local-zone: "bitcoineer.ai" always_refuse
 local-zone: "bitcoinera.app" always_refuse
@@ -100977,6 +100979,7 @@ local-zone: "davedesmond.xyz" always_refuse
 local-zone: "davelectro.com" always_refuse
 local-zone: "daverresa.ml" always_refuse
 local-zone: "davesandbusters.com" always_refuse
+local-zone: "davesbiomarkt.de" always_refuse
 local-zone: "daveskerspalkala.tk" always_refuse
 local-zone: "david-pauli24.de" always_refuse
 local-zone: "davidarielszauder.com" always_refuse
@@ -104095,6 +104098,7 @@ local-zone: "derivative.studio" always_refuse
 local-zone: "derivepoleideal.com" always_refuse
 local-zone: "derjmi.rest" always_refuse
 local-zone: "derjohnmemarthersba.tk" always_refuse
+local-zone: "derkaminofenhandel.de" always_refuse
 local-zone: "derkatapecdefor.tk" always_refuse
 local-zone: "derkatzenshop.de" always_refuse
 local-zone: "derkelitisel.tk" always_refuse
@@ -108194,7 +108198,6 @@ local-zone: "directcarparts.fr" always_refuse
 local-zone: "directcrop.xyz" always_refuse
 local-zone: "directdns.info" always_refuse
 local-zone: "directedwisdom.com" always_refuse
-local-zone: "directepargne.com" always_refuse
 local-zone: "directeurdestransfertbnp.fr" always_refuse
 local-zone: "directeursocgen.fr" always_refuse
 local-zone: "directfederalcreditunion.biz" always_refuse
@@ -176636,7 +176639,6 @@ local-zone: "ilukjw.tokyo" always_refuse
 local-zone: "ilulay.tokyo" always_refuse
 local-zone: "ilulkifgoci.ml" always_refuse
 local-zone: "ilumanic.tk" always_refuse
-local-zone: "ilumina.center" always_refuse
 local-zone: "ilunenkleson.gq" always_refuse
 local-zone: "ilupinnancess.tk" always_refuse
 local-zone: "ilusanacanin.tk" always_refuse
@@ -191263,7 +191265,6 @@ local-zone: "justcontvidi.tk" always_refuse
 local-zone: "justcrypunxarant.tk" always_refuse
 local-zone: "justcuvendiatrad.tk" always_refuse
 local-zone: "justcv.com" always_refuse
-local-zone: "justdance-events.nl" always_refuse
 local-zone: "justdesicni.tk" always_refuse
 local-zone: "justdirtdege.tk" always_refuse
 local-zone: "justdisingpaklures.ml" always_refuse
@@ -214559,7 +214560,6 @@ local-zone: "lovegraco.cn" always_refuse
 local-zone: "lovehatxxx.com" always_refuse
 local-zone: "loveherbal.com" always_refuse
 local-zone: "lovehub.life" always_refuse
-local-zone: "loveideaet.click" always_refuse
 local-zone: "loveisfreedomstore.com" always_refuse
 local-zone: "lovekitchen.org" always_refuse
 local-zone: "loveknitzab.click" always_refuse
@@ -223758,6 +223758,7 @@ local-zone: "medialine.org" always_refuse
 local-zone: "medialive.fr" always_refuse
 local-zone: "medialogi.xyz" always_refuse
 local-zone: "mediamarkit.de" always_refuse
+local-zone: "mediamarkt-gg.de" always_refuse
 local-zone: "mediamattei.it" always_refuse
 local-zone: "mediamaxi.online" always_refuse
 local-zone: "mediamend.net" always_refuse
@@ -224447,7 +224448,6 @@ local-zone: "melistrike.fr" always_refuse
 local-zone: "melisttatmaconri.ml" always_refuse
 local-zone: "melitiliphibard.cf" always_refuse
 local-zone: "melitta-online.cz" always_refuse
-local-zone: "melittaosterreich.at" always_refuse
 local-zone: "melivivestzeab.ml" always_refuse
 local-zone: "meliwan.fr" always_refuse
 local-zone: "meljensdesigns.com" always_refuse
@@ -227364,7 +227364,6 @@ local-zone: "milano-pizzaservice-neumarkt.de" always_refuse
 local-zone: "milanoimpagliaturasedie.eu" always_refuse
 local-zone: "milanostore-outlet.fr" always_refuse
 local-zone: "milapchaelirabra.tk" always_refuse
-local-zone: "milaravibes.de" always_refuse
 local-zone: "milcalatahaja.tk" always_refuse
 local-zone: "milcelltolengeeks.tk" always_refuse
 local-zone: "milcentdissali.tk" always_refuse
@@ -306165,6 +306164,7 @@ local-zone: "salespersonbvppg.buzz" always_refuse
 local-zone: "salesportshoe.com" always_refuse
 local-zone: "salesrentalsservice.com" always_refuse
 local-zone: "salestore-vip.shop" always_refuse
+local-zone: "salestores.shop" always_refuse
 local-zone: "salesupocord.cf" always_refuse
 local-zone: "salesupply.news" always_refuse
 local-zone: "saletipentua.ml" always_refuse
@@ -306253,7 +306253,6 @@ local-zone: "salomonhungary.net" always_refuse
 local-zone: "salomonmarseille.fr" always_refuse
 local-zone: "salomonoutlet.fr" always_refuse
 local-zone: "salomonoutletgermany.de" always_refuse
-local-zone: "salomonoutletireland.com" always_refuse
 local-zone: "salomonoutletstoresusa.com" always_refuse
 local-zone: "salomonparis.fr" always_refuse
 local-zone: "salomonparismagasin.fr" always_refuse
@@ -321486,6 +321485,7 @@ local-zone: "solarflowcrm.com" always_refuse
 local-zone: "solarforex.xyz" always_refuse
 local-zone: "solargeotech.net" always_refuse
 local-zone: "solargier-poland.click" always_refuse
+local-zone: "solarheim.com" always_refuse
 local-zone: "solaricstore.com" always_refuse
 local-zone: "solarien-berlin.de" always_refuse
 local-zone: "solarieshop.dk" always_refuse
@@ -338497,6 +338497,7 @@ local-zone: "teksapienshosting.com" always_refuse
 local-zone: "teksmz.bar" always_refuse
 local-zone: "teksmz.rest" always_refuse
 local-zone: "tekst-piosenki.eu" always_refuse
+local-zone: "tekstnet.com" always_refuse
 local-zone: "tekthost.info" always_refuse
 local-zone: "tektisecicopa.tk" always_refuse
 local-zone: "tekto.pro" always_refuse
@@ -351257,6 +351258,7 @@ local-zone: "trade-shop.online" always_refuse
 local-zone: "trade-x.net" always_refuse
 local-zone: "trade.amlin-limited.info" always_refuse
 local-zone: "trade.republicgestion.cc" always_refuse
+local-zone: "trade.republicgestion.com" always_refuse
 local-zone: "trade.xyz" always_refuse
 local-zone: "trade212-fr.fr" always_refuse
 local-zone: "tradeavapro.com" always_refuse
@@ -374712,7 +374714,6 @@ local-zone: "vitalnfo.fr" always_refuse
 local-zone: "vitalprime.fr" always_refuse
 local-zone: "vitals-formulairs.fr" always_refuse
 local-zone: "vitamin-ss.xyz" always_refuse
-local-zone: "vitaminedirekt.com" always_refuse
 local-zone: "vitamines-informations.com" always_refuse
 local-zone: "vitaminizingfrshc.buzz" always_refuse
 local-zone: "vitaminz.si" always_refuse
@@ -376041,7 +376042,6 @@ local-zone: "voresrestaurant.dk" always_refuse
 local-zone: "voresvejle.dk" always_refuse
 local-zone: "vorimelele.cf" always_refuse
 local-zone: "vorisol-fr.fr" always_refuse
-local-zone: "vorisol.com.de" always_refuse
 local-zone: "vorisolofficiel.fr" always_refuse
 local-zone: "vorlemovapli.tk" always_refuse
 local-zone: "vorlidotfou.cf" always_refuse
