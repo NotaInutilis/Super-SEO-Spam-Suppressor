@@ -2759,6 +2759,7 @@ neg {name=1-2-3-webportal.de; types=domain;}
 neg {name=1-class-sexshop.dk; types=domain;}
 neg {name=1-coolzino.fr; types=domain;}
 neg {name=1-jj.xyz; types=domain;}
+neg {name=1-rx-shop.com; types=domain;}
 neg {name=1-speaking.com; types=domain;}
 neg {name=1-win.fr; types=domain;}
 neg {name=1-wins.fr; types=domain;}
@@ -6016,6 +6017,7 @@ neg {name=1nbsbzs.cyou; types=domain;}
 neg {name=1ncbym8.shop; types=domain;}
 neg {name=1ne6hz.cyou; types=domain;}
 neg {name=1neegr8.shop; types=domain;}
+neg {name=1netzteil.de; types=domain;}
 neg {name=1neuq.cyou; types=domain;}
 neg {name=1newstoregame.com; types=domain;}
 neg {name=1nfjfz8.shop; types=domain;}
@@ -9994,6 +9996,7 @@ neg {name=2pjg2cd.work; types=domain;}
 neg {name=2pjmc.bar; types=domain;}
 neg {name=2pjqxrw.tokyo; types=domain;}
 neg {name=2pkrqf.tokyo; types=domain;}
+neg {name=2pl2gu6gottr6nd.shop; types=domain;}
 neg {name=2pln3m.tokyo; types=domain;}
 neg {name=2pm2mt.cyou; types=domain;}
 neg {name=2pmhoq.xyz; types=domain;}
@@ -27352,6 +27355,7 @@ neg {name=93kax1.tokyo; types=domain;}
 neg {name=93ktz0.shop; types=domain;}
 neg {name=93l2xi.cyou; types=domain;}
 neg {name=93mac1m.cyou; types=domain;}
+neg {name=93mobiles.com; types=domain;}
 neg {name=93mqbu.cn; types=domain;}
 neg {name=93mv8o.tokyo; types=domain;}
 neg {name=93mw29j.cyou; types=domain;}
@@ -31425,6 +31429,7 @@ neg {name=ac-strasboourg.fr; types=domain;}
 neg {name=ac-toulouse31.fr; types=domain;}
 neg {name=ac-tours-tours.fr; types=domain;}
 neg {name=ac-tours.fr; types=domain;}
+neg {name=ac-troyes.fr; types=domain;}
 neg {name=ac-uadeloupe.fr; types=domain;}
 neg {name=ac-verdailles.fr; types=domain;}
 neg {name=ac-versaile.fr; types=domain;}
@@ -34319,6 +34324,7 @@ neg {name=aevxqn.tokyo; types=domain;}
 neg {name=aewbef.rest; types=domain;}
 neg {name=aewjwo.tokyo; types=domain;}
 neg {name=aewp.eu; types=domain;}
+neg {name=aewr4rshrrn490l.shop; types=domain;}
 neg {name=aewxkk.bar; types=domain;}
 neg {name=aexg2j.cyou; types=domain;}
 neg {name=aexjop.tokyo; types=domain;}
@@ -35428,7 +35434,6 @@ neg {name=agrespeyney.ml; types=domain;}
 neg {name=agrestefolgren.tk; types=domain;}
 neg {name=agri-activation.fr; types=domain;}
 neg {name=agri-securicode.fr; types=domain;}
-neg {name=agri-service83.com; types=domain;}
 neg {name=agrial-culture.com; types=domain;}
 neg {name=agrialfinanzen.de; types=domain;}
 neg {name=agriandindusupply.com; types=domain;}
@@ -36258,6 +36263,7 @@ neg {name=airflowonline.buzz; types=domain;}
 neg {name=airfmei.cyou; types=domain;}
 neg {name=airforce1-nike.fr; types=domain;}
 neg {name=airforceonepaschersolde.fr; types=domain;}
+neg {name=airfrance-2e.fr; types=domain;}
 neg {name=airfrance-relationce.fr; types=domain;}
 neg {name=airfrance-rh.fr; types=domain;}
 neg {name=airfrance-surbooking.fr; types=domain;}
@@ -36360,7 +36366,6 @@ neg {name=airupsoldes.fr; types=domain;}
 neg {name=airupsrbija.com; types=domain;}
 neg {name=airwebs.xyz; types=domain;}
 neg {name=airxzk.tokyo; types=domain;}
-neg {name=airyano.com; types=domain;}
 neg {name=ais-data.de; types=domain;}
 neg {name=aisandbox-pa.googleapis.com; types=domain;}
 neg {name=aisatoyscn.com; types=domain;}
@@ -37410,6 +37415,7 @@ neg {name=alexandarcasino.fr; types=domain;}
 neg {name=alexander-ahrens.de; types=domain;}
 neg {name=alexander-casino-en-ligne.fr; types=domain;}
 neg {name=alexander-casino-france.fr; types=domain;}
+neg {name=alexander-en-ligne.fr; types=domain;}
 neg {name=alexanderbonus.fr; types=domain;}
 neg {name=alexandercasino-bet.fr; types=domain;}
 neg {name=alexandercasino-bonus.fr; types=domain;}
@@ -38130,6 +38136,7 @@ neg {name=almesolpodepe.tk; types=domain;}
 neg {name=almeticnace.tk; types=domain;}
 neg {name=almetvihapna.tk; types=domain;}
 neg {name=almgrd.tokyo; types=domain;}
+neg {name=almgrensjogoteborg.com; types=domain;}
 neg {name=almiclustharmli.tk; types=domain;}
 neg {name=almikitningklunban.tk; types=domain;}
 neg {name=almilitojel.tk; types=domain;}
@@ -39032,6 +39039,8 @@ neg {name=amazon-actualisations.fr; types=domain;}
 neg {name=amazon-annonce.fr; types=domain;}
 neg {name=amazon-annoncen.fr; types=domain;}
 neg {name=amazon-assistance.fr; types=domain;}
+neg {name=amazon-auto.fr; types=domain;}
+neg {name=amazon-autos.fr; types=domain;}
 neg {name=amazon-billing.fr; types=domain;}
 neg {name=amazon-ciient.fr; types=domain;}
 neg {name=amazon-commande.fr; types=domain;}
@@ -39108,6 +39117,7 @@ neg {name=amazonappui.fr; types=domain;}
 neg {name=amazonassistance-info.fr; types=domain;}
 neg {name=amazonassistance.fr; types=domain;}
 neg {name=amazonaus.com; types=domain;}
+neg {name=amazonautos.fr; types=domain;}
 neg {name=amazonazon.fr; types=domain;}
 neg {name=amazonboutique.fr; types=domain;}
 neg {name=amazonboxus.com; types=domain;}
@@ -41630,7 +41640,6 @@ neg {name=angelgieplotgamb.tk; types=domain;}
 neg {name=angelicalbalance.com; types=domain;}
 neg {name=angelikawechsler.buzz; types=domain;}
 neg {name=angelmusicguitars.com; types=domain;}
-neg {name=angelnentdecken.com; types=domain;}
 neg {name=angelodanesi.it; types=domain;}
 neg {name=angelonia.xyz; types=domain;}
 neg {name=angels-universe.com; types=domain;}
@@ -45993,6 +46002,7 @@ neg {name=artificialpro.buzz; types=domain;}
 neg {name=artificialstudio.ai; types=domain;}
 neg {name=artifylabs.io; types=domain;}
 neg {name=artigianodelborgo.it; types=domain;}
+neg {name=artikel-vergleichen.de; types=domain;}
 neg {name=artiklid.eu; types=domain;}
 neg {name=artiksdesign.fr; types=domain;}
 neg {name=artilex.eu; types=domain;}
@@ -49922,6 +49932,7 @@ neg {name=avusunclerex.tk; types=domain;}
 neg {name=avuvfag.cyou; types=domain;}
 neg {name=avuyec.bar; types=domain;}
 neg {name=avuyzmf.tokyo; types=domain;}
+neg {name=avvenice.com; types=domain;}
 neg {name=avvfmy.tokyo; types=domain;}
 neg {name=avvnol.tokyo; types=domain;}
 neg {name=avvocatopamelamariotti.it; types=domain;}
@@ -53152,9 +53163,11 @@ neg {name=banzai-bonus.fr; types=domain;}
 neg {name=banzai-casino-fr.fr; types=domain;}
 neg {name=banzai-casino.fr; types=domain;}
 neg {name=banzai-casinos.fr; types=domain;}
+neg {name=banzai-en-ligne.fr; types=domain;}
 neg {name=banzai-fr.fr; types=domain;}
 neg {name=banzai-game.fr; types=domain;}
 neg {name=banzai-games.fr; types=domain;}
+neg {name=banzai-jeux.fr; types=domain;}
 neg {name=banzai-login.fr; types=domain;}
 neg {name=banzai-mobile.fr; types=domain;}
 neg {name=banzai-online.fr; types=domain;}
@@ -53163,6 +53176,7 @@ neg {name=banzaibonus.fr; types=domain;}
 neg {name=banzaicasino-en-ligne.fr; types=domain;}
 neg {name=banzaicasino-enligne.fr; types=domain;}
 neg {name=banzaicasino-fr.fr; types=domain;}
+neg {name=banzaicasino.fr; types=domain;}
 neg {name=banzaicasino365.fr; types=domain;}
 neg {name=banzaicasinos.fr; types=domain;}
 neg {name=banzaifr.fr; types=domain;}
@@ -57679,6 +57693,7 @@ neg {name=betify-official-site.fr; types=domain;}
 neg {name=betify-officiel1.fr; types=domain;}
 neg {name=betify-officiel3.fr; types=domain;}
 neg {name=betify-online.fr; types=domain;}
+neg {name=betify-paris.fr; types=domain;}
 neg {name=betify-play.fr; types=domain;}
 neg {name=betify-pro.fr; types=domain;}
 neg {name=betify-promo.fr; types=domain;}
@@ -57686,6 +57701,8 @@ neg {name=betify-review.fr; types=domain;}
 neg {name=betify-sh.fr; types=domain;}
 neg {name=betify-sign-in.fr; types=domain;}
 neg {name=betify-site.fr; types=domain;}
+neg {name=betify-slots.fr; types=domain;}
+neg {name=betify-sport.fr; types=domain;}
 neg {name=betify.wf; types=domain;}
 neg {name=betify.xyz; types=domain;}
 neg {name=betify10.fr; types=domain;}
@@ -57699,6 +57716,7 @@ neg {name=betify8.fr; types=domain;}
 neg {name=betify8sh.fr; types=domain;}
 neg {name=betify9.fr; types=domain;}
 neg {name=betify9sh.fr; types=domain;}
+neg {name=betifyapp.fr; types=domain;}
 neg {name=betifyapplication-bonus.fr; types=domain;}
 neg {name=betifyapplication-connexion.fr; types=domain;}
 neg {name=betifyapplication.fr; types=domain;}
@@ -59537,6 +59555,7 @@ neg {name=bikes-and-parts.dk; types=domain;}
 neg {name=bikesales.xyz; types=domain;}
 neg {name=bikescompetitive.com; types=domain;}
 neg {name=bikesdividedbargaining.com; types=domain;}
+neg {name=bikesecke.com; types=domain;}
 neg {name=bikeservice-store.com; types=domain;}
 neg {name=bikesexpert-de.com; types=domain;}
 neg {name=bikeskraft.de; types=domain;}
@@ -63267,12 +63286,10 @@ neg {name=bnoqup.bar; types=domain;}
 neg {name=bnox.fr; types=domain;}
 neg {name=bnp-acces.fr; types=domain;}
 neg {name=bnp-cle-digitale.fr; types=domain;}
-neg {name=bnp-coin.com; types=domain;}
 neg {name=bnp-espace-particuliers.fr; types=domain;}
 neg {name=bnp-group.fr; types=domain;}
 neg {name=bnp-immobilier.fr; types=domain;}
 neg {name=bnp-otc.com; types=domain;}
-neg {name=bnp-otccoin.com; types=domain;}
 neg {name=bnp-paiement-annulation.fr; types=domain;}
 neg {name=bnp-paribas-banque.fr; types=domain;}
 neg {name=bnp-paribas-cledigital.fr; types=domain;}
@@ -66276,7 +66293,6 @@ neg {name=brendang.xyz; types=domain;}
 neg {name=brendens.website; types=domain;}
 neg {name=brenderoci.ga; types=domain;}
 neg {name=brenhen.icu; types=domain;}
-neg {name=brenholz-karl.de; types=domain;}
 neg {name=brenhorcochosy.gq; types=domain;}
 neg {name=breninapliapec.tk; types=domain;}
 neg {name=brenizebtama.ml; types=domain;}
@@ -66298,7 +66314,6 @@ neg {name=brennholz-quelle.de; types=domain;}
 neg {name=brennholz-sale.com; types=domain;}
 neg {name=brennholz-wieslohn.de; types=domain;}
 neg {name=brennholz-world.at; types=domain;}
-neg {name=brennholz-ws.de; types=domain;}
 neg {name=brennholzangebot.com; types=domain;}
 neg {name=brennholzanhanger.de; types=domain;}
 neg {name=brennholzauswahl.de; types=domain;}
@@ -66314,9 +66329,9 @@ neg {name=brennholzhaus.de; types=domain;}
 neg {name=brennholzhochwald-de.com; types=domain;}
 neg {name=brennholzkamin.de; types=domain;}
 neg {name=brennholzkontorscharf.de; types=domain;}
-neg {name=brennholzkraft.com; types=domain;}
 neg {name=brennholzmeister.de; types=domain;}
 neg {name=brennholzmuscheid.com; types=domain;}
+neg {name=brennholzrupp.de; types=domain;}
 neg {name=brennholzs.com; types=domain;}
 neg {name=brennholzschommer.de; types=domain;}
 neg {name=brennholzshop24.com; types=domain;}
@@ -66494,6 +66509,7 @@ neg {name=brickenstock.fr; types=domain;}
 neg {name=brickinstock.fr; types=domain;}
 neg {name=bricksb.com; types=domain;}
 neg {name=brickswitnessed.com; types=domain;}
+neg {name=bricoandpool.com; types=domain;}
 neg {name=bricodeot.fr; types=domain;}
 neg {name=bricodepot-service.fr; types=domain;}
 neg {name=bricodept.fr; types=domain;}
@@ -69299,7 +69315,6 @@ neg {name=buyfamgift.de; types=domain;}
 neg {name=buyfelightouch.tk; types=domain;}
 neg {name=buyforless.xyz; types=domain;}
 neg {name=buygacumbblocat.ga; types=domain;}
-neg {name=buygadgets.site; types=domain;}
 neg {name=buygalore.xyz; types=domain;}
 neg {name=buygicisdemins.cf; types=domain;}
 neg {name=buygloskidneconto.tk; types=domain;}
@@ -72527,6 +72542,7 @@ neg {name=canada2024-lnterac.fr; types=domain;}
 neg {name=canadabreakingnews.com; types=domain;}
 neg {name=canadacad.ca; types=domain;}
 neg {name=canadacrimeindex.com; types=domain;}
+neg {name=canadadrugsdirect.com; types=domain;}
 neg {name=canadadrugstore.com; types=domain;}
 neg {name=canadagooseoutletfrance.fr; types=domain;}
 neg {name=canadagoosepaschere.fr; types=domain;}
@@ -72783,7 +72799,6 @@ neg {name=canodnostcatu.tk; types=domain;}
 neg {name=canodolcuse.ml; types=domain;}
 neg {name=canoe-gorgesdutarn.fr; types=domain;}
 neg {name=canoeeverywhereannihilate.com; types=domain;}
-neg {name=canoefans.com; types=domain;}
 neg {name=canonfr.fr; types=domain;}
 neg {name=canonfrance.fr; types=domain;}
 neg {name=canonmedicalsystemsfrancesas.fr; types=domain;}
@@ -72989,7 +73004,6 @@ neg {name=capitalonei.com; types=domain;}
 neg {name=capitalpilots.com; types=domain;}
 neg {name=capitalpluspltd.com; types=domain;}
 neg {name=capitalregionusa.fr; types=domain;}
-neg {name=capitalreserveltd.com; types=domain;}
 neg {name=capitalretro.buzz; types=domain;}
 neg {name=capitalsail.com; types=domain;}
 neg {name=capitalsant.fr; types=domain;}
@@ -78480,7 +78494,6 @@ neg {name=cfcaps.rest; types=domain;}
 neg {name=cfcdist.gdn; types=domain;}
 neg {name=cfco2013.fr; types=domain;}
 neg {name=cfd.diamond-tradeltd.com; types=domain;}
-neg {name=cfd.eliteai-t.com; types=domain;}
 neg {name=cfdbrokernsz.web.app; types=domain;}
 neg {name=cfddbyf.bar; types=domain;}
 neg {name=cfdgeh.cyou; types=domain;}
@@ -80312,6 +80325,7 @@ neg {name=checkout-shops.fr; types=domain;}
 neg {name=checkout-store.fr; types=domain;}
 neg {name=checkout.rezeptedesgeschmacks.com; types=domain;}
 neg {name=checkout3dsecure.fr; types=domain;}
+neg {name=checkouts-shop.fr; types=domain;}
 neg {name=checkpawwiegrasun.tk; types=domain;}
 neg {name=checkpituru.gq; types=domain;}
 neg {name=checkpofernglophin.tk; types=domain;}
@@ -85569,6 +85583,7 @@ neg {name=clickadddilla.com; types=domain;}
 neg {name=clickandbeauty.ch; types=domain;}
 neg {name=clickcafe.in; types=domain;}
 neg {name=clickcanv.com; types=domain;}
+neg {name=clickeentregas.com.br; types=domain;}
 neg {name=clicketyclack.info; types=domain;}
 neg {name=clickfannels.com; types=domain;}
 neg {name=clickfork.com; types=domain;}
@@ -86071,6 +86086,7 @@ neg {name=clogiclabe.ga; types=domain;}
 neg {name=cloglamarrivi.ga; types=domain;}
 neg {name=clogminnatehydting.gq; types=domain;}
 neg {name=clognicestalert.com; types=domain;}
+neg {name=clogsaleuuu.click; types=domain;}
 neg {name=clogtapulrolire.ml; types=domain;}
 neg {name=clogundotisee.gq; types=domain;}
 neg {name=cloisterparole.com; types=domain;}
@@ -86410,6 +86426,7 @@ neg {name=clubdieppe.fr; types=domain;}
 neg {name=clubdoctissimo.fr; types=domain;}
 neg {name=clubdubai.it; types=domain;}
 neg {name=clubdunkerque.fr; types=domain;}
+neg {name=clubeboss.de; types=domain;}
 neg {name=clubeleqerbo.tk; types=domain;}
 neg {name=clubenaninaful.cf; types=domain;}
 neg {name=clubenghienlesbains.fr; types=domain;}
@@ -89357,6 +89374,7 @@ neg {name=comptafalriroder.cf; types=domain;}
 neg {name=comptafevasgingpers.cf; types=domain;}
 neg {name=comptaghuhebookve.tk; types=domain;}
 neg {name=comptananzaroun.gq; types=domain;}
+neg {name=comptanoreply.fr; types=domain;}
 neg {name=comptartiderw.tk; types=domain;}
 neg {name=compte-a-rebours-francois-hollande.fr; types=domain;}
 neg {name=compte-abonnement-plus.fr; types=domain;}
@@ -91924,6 +91942,7 @@ neg {name=convention-partenaires-particuliers.fr; types=domain;}
 neg {name=conventionalkiller.com; types=domain;}
 neg {name=conventmoderntemporal.com; types=domain;}
 neg {name=conventtasvisimp.tk; types=domain;}
+neg {name=conver2clickapp.com; types=domain;}
 neg {name=conversationinjection.com; types=domain;}
 neg {name=converse--france.fr; types=domain;}
 neg {name=converse-finland.com; types=domain;}
@@ -94097,6 +94116,7 @@ neg {name=crafpivecorholmcep.tk; types=domain;}
 neg {name=crafraiclifticolphe.cf; types=domain;}
 neg {name=crafsauheatuncouma.cf; types=domain;}
 neg {name=crafsekecume.tk; types=domain;}
+neg {name=craft-folk.com; types=domain;}
 neg {name=craft-soldes.fr; types=domain;}
 neg {name=craft0kv3.web.app; types=domain;}
 neg {name=craftantgenlanota.cf; types=domain;}
@@ -94638,6 +94658,7 @@ neg {name=credit-du-nord-securite.fr; types=domain;}
 neg {name=credit-du-nord-verif.fr; types=domain;}
 neg {name=credit-du-nord-vpass.fr; types=domain;}
 neg {name=credit-fortuneo.fr; types=domain;}
+neg {name=credit-immobilier-fortuneo.fr; types=domain;}
 neg {name=credit-lcl.fr; types=domain;}
 neg {name=credit-moins-cher.fr; types=domain;}
 neg {name=credit-municipal-france.fr; types=domain;}
@@ -94675,6 +94696,7 @@ neg {name=creditagricoleidf.fr; types=domain;}
 neg {name=creditagricolenord.fr; types=domain;}
 neg {name=creditagricoleparis.fr; types=domain;}
 neg {name=creditagricoler.fr; types=domain;}
+neg {name=creditagricolle.fr; types=domain;}
 neg {name=creditagrisecuripass.fr; types=domain;}
 neg {name=creditatlas.fr; types=domain;}
 neg {name=creditcardmachines.biz; types=domain;}
@@ -95990,6 +96012,7 @@ neg {name=crypsiomitusyn.tk; types=domain;}
 neg {name=crypsoftremlilipop.tk; types=domain;}
 neg {name=cryptaloot.pro; types=domain;}
 neg {name=crypteo.io; types=domain;}
+neg {name=cryptex-vip.com; types=domain;}
 neg {name=crypticrealm.com; types=domain;}
 neg {name=crypto-currency-exchanges.trade; types=domain;}
 neg {name=crypto-institute.com; types=domain;}
@@ -96050,6 +96073,7 @@ neg {name=cryptorino-casino.fr; types=domain;}
 neg {name=cryptorinocasino.fr; types=domain;}
 neg {name=cryptorushcasino.fr; types=domain;}
 neg {name=cryptos.solutions; types=domain;}
+neg {name=cryptosimple.app; types=domain;}
 neg {name=cryptosone.com; types=domain;}
 neg {name=cryptotrader.app; types=domain;}
 neg {name=cryptotrading.asia; types=domain;}
@@ -96348,6 +96372,7 @@ neg {name=ctatmecahobble.tk; types=domain;}
 neg {name=ctay1lg.tokyo; types=domain;}
 neg {name=ctb8ny.cyou; types=domain;}
 neg {name=ctbia.tokyo; types=domain;}
+neg {name=ctbike.pl; types=domain;}
 neg {name=ctc-recouvrement.fr; types=domain;}
 neg {name=ctcg3o.xyz; types=domain;}
 neg {name=ctchoops.buzz; types=domain;}
@@ -97555,7 +97580,6 @@ neg {name=cuzthm.tokyo; types=domain;}
 neg {name=cuzvajarkaisumi.tk; types=domain;}
 neg {name=cv-ameli.fr; types=domain;}
 neg {name=cv-regularisation.fr; types=domain;}
-neg {name=cv-tech-onlineshop.de; types=domain;}
 neg {name=cv-telegrvn.org; types=domain;}
 neg {name=cv184d.cyou; types=domain;}
 neg {name=cv1aoh.tokyo; types=domain;}
@@ -100034,6 +100058,7 @@ neg {name=dallretulom.tk; types=domain;}
 neg {name=dalltelitetent.cf; types=domain;}
 neg {name=dalma.co; types=domain;}
 neg {name=dalmose-boligmontering.dk; types=domain;}
+neg {name=dalnicka.cz; types=domain;}
 neg {name=dalnienali.tk; types=domain;}
 neg {name=dalocounalesta.tk; types=domain;}
 neg {name=dalonpetide.tk; types=domain;}
@@ -101893,7 +101918,6 @@ neg {name=de-fahrradshop.com; types=domain;}
 neg {name=de-flex-job.pro; types=domain;}
 neg {name=de-lumelia.com; types=domain;}
 neg {name=de-mi-nis-ner.info; types=domain;}
-neg {name=de-musicshop.com; types=domain;}
 neg {name=de-ner-mi-nis4.info; types=domain;}
 neg {name=de-nis-ner-mi-5.info; types=domain;}
 neg {name=de-smuller.nl; types=domain;}
@@ -103365,6 +103389,7 @@ neg {name=denbhurparacjazz.cf; types=domain;}
 neg {name=denbowlwardsochata.tk; types=domain;}
 neg {name=denbswizrestcamequar.tk; types=domain;}
 neg {name=denburslinrerete.cf; types=domain;}
+neg {name=denbypotteryuk.com; types=domain;}
 neg {name=dencadehoumis.ml; types=domain;}
 neg {name=dencarubel.cf; types=domain;}
 neg {name=dencasoteback.tk; types=domain;}
@@ -104367,6 +104392,7 @@ neg {name=derurelectber.gq; types=domain;}
 neg {name=dervaipedsaltsympba.ga; types=domain;}
 neg {name=derviasaporchco.tk; types=domain;}
 neg {name=dervibucningwhitt.ga; types=domain;}
+neg {name=dervixline.com; types=domain;}
 neg {name=dervmk.tokyo; types=domain;}
 neg {name=dervosemdiscsahan.tk; types=domain;}
 neg {name=derwaramicmo.ml; types=domain;}
@@ -105063,6 +105089,7 @@ neg {name=deutschesholzwerk.de; types=domain;}
 neg {name=deutschewell.de; types=domain;}
 neg {name=deutschezeltwelt.com; types=domain;}
 neg {name=deutschfollowup.cc; types=domain;}
+neg {name=deutschjobs.xyz; types=domain;}
 neg {name=deutschland-heizoelpreis.de; types=domain;}
 neg {name=deutschland.com; types=domain;}
 neg {name=deutschlandticket.website; types=domain;}
@@ -109504,6 +109531,7 @@ neg {name=divorcepetition.xyz; types=domain;}
 neg {name=divorceresentmentconsists.com; types=domain;}
 neg {name=divorcesailing.com; types=domain;}
 neg {name=divorcioenciudadreal.es; types=domain;}
+neg {name=divorion.com; types=domain;}
 neg {name=divtgt.tokyo; types=domain;}
 neg {name=divxland.org; types=domain;}
 neg {name=divxlemaces.tk; types=domain;}
@@ -110052,7 +110080,6 @@ neg {name=dlx6w0.cyou; types=domain;}
 neg {name=dlxetje.bar; types=domain;}
 neg {name=dlxff3a.tokyo; types=domain;}
 neg {name=dlxipa.tokyo; types=domain;}
-neg {name=dly-home.com; types=domain;}
 neg {name=dlycpvw.tokyo; types=domain;}
 neg {name=dlygxm.work; types=domain;}
 neg {name=dlytl1.tokyo; types=domain;}
@@ -112960,7 +112987,6 @@ neg {name=dress-desiree.com; types=domain;}
 neg {name=dress-market.com; types=domain;}
 neg {name=dress-store.fr; types=domain;}
 neg {name=dresserstil.xyz; types=domain;}
-neg {name=dressfat.com; types=domain;}
 neg {name=dressinlaw.pl; types=domain;}
 neg {name=dressmede.xyz; types=domain;}
 neg {name=dressmyway.com; types=domain;}
@@ -120667,7 +120693,6 @@ neg {name=elisterciquan.tk; types=domain;}
 neg {name=elitacolusov.tk; types=domain;}
 neg {name=elitamuramen.gq; types=domain;}
 neg {name=elite-idraet-aarhus.dk; types=domain;}
-neg {name=elite-patrimoine.com; types=domain;}
 neg {name=elite-utility-app.com; types=domain;}
 neg {name=eliteai.tools; types=domain;}
 neg {name=eliteautosalesia.com; types=domain;}
@@ -121558,6 +121583,7 @@ neg {name=emmafastbipar.ml; types=domain;}
 neg {name=emmafr.fr; types=domain;}
 neg {name=emmakeller.de; types=domain;}
 neg {name=emmaldegu.cf; types=domain;}
+neg {name=emmalove.de; types=domain;}
 neg {name=emmamartrituals.shop; types=domain;}
 neg {name=emmascharms.info; types=domain;}
 neg {name=emmasje.ga; types=domain;}
@@ -125759,6 +125785,7 @@ neg {name=esavconliban.tk; types=domain;}
 neg {name=esavoyages.fr; types=domain;}
 neg {name=esavwenra.tk; types=domain;}
 neg {name=esazal.tk; types=domain;}
+neg {name=esb-boisdechauffage.fr; types=domain;}
 neg {name=esb2ei.tokyo; types=domain;}
 neg {name=esbarsemaso.tk; types=domain;}
 neg {name=esbastiodolte.tk; types=domain;}
@@ -131397,6 +131424,7 @@ neg {name=fahrradersport.com; types=domain;}
 neg {name=fahrradeshop.com; types=domain;}
 neg {name=fahrradexklusiv.de; types=domain;}
 neg {name=fahrradgeschaft-de.com; types=domain;}
+neg {name=fahrradhandel-ahrens.de; types=domain;}
 neg {name=fahrradhandel-alf.de; types=domain;}
 neg {name=fahrradhandel-daempfle.de; types=domain;}
 neg {name=fahrradhandel-koumagnon.de; types=domain;}
@@ -135475,6 +135503,7 @@ neg {name=finances-contravention.fr; types=domain;}
 neg {name=finances-dgf.fr; types=domain;}
 neg {name=finances-dgfip.fr; types=domain;}
 neg {name=finances-dgflip.fr; types=domain;}
+neg {name=finances-goov.fr; types=domain;}
 neg {name=finances-gouv-brif.fr; types=domain;}
 neg {name=finances-gouv-dgfp-controle-tva.fr; types=domain;}
 neg {name=finances-gouv-info.fr; types=domain;}
@@ -135515,7 +135544,6 @@ neg {name=finanzplanungwittenberg.com; types=domain;}
 neg {name=finaqimumevi.cf; types=domain;}
 neg {name=finaretermuder.ga; types=domain;}
 neg {name=finarte.es; types=domain;}
-neg {name=finasport.de; types=domain;}
 neg {name=finate.xyz; types=domain;}
 neg {name=finauact.my.id; types=domain;}
 neg {name=finaurex.com; types=domain;}
@@ -135691,7 +135719,6 @@ neg {name=finesthingsproblem.bar; types=domain;}
 neg {name=finestwood.ee; types=domain;}
 neg {name=finesubmission.com; types=domain;}
 neg {name=finetechnology.xyz; types=domain;}
-neg {name=finetero.com; types=domain;}
 neg {name=finetguytadel.tk; types=domain;}
 neg {name=fineweine.com; types=domain;}
 neg {name=finewineaccess.com; types=domain;}
@@ -138822,6 +138849,7 @@ neg {name=foqy0p.cyou; types=domain;}
 neg {name=for-her-tube.top; types=domain;}
 neg {name=for-sale-if-the-price-is-right.com; types=domain;}
 neg {name=for14.com; types=domain;}
+neg {name=foracing.com; types=domain;}
 neg {name=foradoar.info; types=domain;}
 neg {name=foraneteli.ml; types=domain;}
 neg {name=foransightrafen.ml; types=domain;}
@@ -143337,6 +143365,7 @@ neg {name=funkveferpoegramsup.ga; types=domain;}
 neg {name=funkyaloftdesirable.com; types=domain;}
 neg {name=funkysexycool.com; types=domain;}
 neg {name=funkzabcusapawi.cf; types=domain;}
+neg {name=funkzuhause.de; types=domain;}
 neg {name=funlasabtiza.tk; types=domain;}
 neg {name=funledilola.cf; types=domain;}
 neg {name=funlosubpeddret.ga; types=domain;}
@@ -143538,6 +143567,7 @@ neg {name=futanqihcd.com; types=domain;}
 neg {name=futasotimo.tk; types=domain;}
 neg {name=futbh.bar; types=domain;}
 neg {name=futbolcenter.store; types=domain;}
+neg {name=futbollufo.com; types=domain;}
 neg {name=futbolmaniac.pl; types=domain;}
 neg {name=futeganx.com; types=domain;}
 neg {name=futelasirepu.tk; types=domain;}
@@ -145152,6 +145182,7 @@ neg {name=g9zrqz.cyou; types=domain;}
 neg {name=ga0sjc.cyou; types=domain;}
 neg {name=ga1uyw.cyou; types=domain;}
 neg {name=ga29sq.cyou; types=domain;}
+neg {name=ga2fcapital.com; types=domain;}
 neg {name=ga3ezo.tokyo; types=domain;}
 neg {name=ga4rp6q.cyou; types=domain;}
 neg {name=ga4yb0.tokyo; types=domain;}
@@ -145867,7 +145898,6 @@ neg {name=gaminggadgets.dk; types=domain;}
 neg {name=gaminggermany.site; types=domain;}
 neg {name=gamingkoltuk.com; types=domain;}
 neg {name=gaminglaptopcomputer.com; types=domain;}
-neg {name=gamingmadarin.org; types=domain;}
 neg {name=gamingmarkt.de; types=domain;}
 neg {name=gamingnewsroom.com; types=domain;}
 neg {name=gamingonline.store; types=domain;}
@@ -148773,7 +148803,6 @@ neg {name=gesunbextcythin.ga; types=domain;}
 neg {name=gesund-kaufen.com; types=domain;}
 neg {name=gesund.world; types=domain;}
 neg {name=gesunderrasen.com; types=domain;}
-neg {name=gesundeswelpenhaus.de; types=domain;}
 neg {name=gesundheitkatalog.de; types=domain;}
 neg {name=gesundheits-apo.com; types=domain;}
 neg {name=gesundheitskontrolle.com; types=domain;}
@@ -155341,7 +155370,6 @@ neg {name=gravita-zero.it; types=domain;}
 neg {name=gravitee.io; types=domain;}
 neg {name=gravithowmoter.cf; types=domain;}
 neg {name=graviti.com; types=domain;}
-neg {name=gravity-market.com; types=domain;}
 neg {name=gravity38.ru; types=domain;}
 neg {name=gravityharryexperienced.com; types=domain;}
 neg {name=gravityinternetnet.co.uk; types=domain;}
@@ -162585,7 +162613,6 @@ neg {name=haus-alpenblick.info; types=domain;}
 neg {name=haus-apotheke.eu; types=domain;}
 neg {name=haus-elektro.de; types=domain;}
 neg {name=haus-kaufen-istrien.de; types=domain;}
-neg {name=haus-naturholz.com; types=domain;}
 neg {name=haus-panoramaweg.eu; types=domain;}
 neg {name=haus-winkelmann.de; types=domain;}
 neg {name=hausaderpoti.tk; types=domain;}
@@ -165187,6 +165214,7 @@ neg {name=heizoelkurier.de; types=domain;}
 neg {name=heizoellieferung.de; types=domain;}
 neg {name=heizoelmeister.de; types=domain;}
 neg {name=heizoelnord.com; types=domain;}
+neg {name=heizoelpreise-region.de; types=domain;}
 neg {name=heizoelprofi.de; types=domain;}
 neg {name=heizoelrabatt.de; types=domain;}
 neg {name=heizoelteam.de; types=domain;}
@@ -165685,6 +165713,7 @@ neg {name=hepbahis.xyz; types=domain;}
 neg {name=heperstisymt.gq; types=domain;}
 neg {name=hephosymtvocas.tk; types=domain;}
 neg {name=hepiwhacpayvi.tk; types=domain;}
+neg {name=hepldhvp82znjgv.shop; types=domain;}
 neg {name=hepper.best; types=domain;}
 neg {name=hepper.com; types=domain;}
 neg {name=heppqt.tokyo; types=domain;}
@@ -168825,7 +168854,6 @@ neg {name=homelotsartistinsides.xyz; types=domain;}
 neg {name=homely.life; types=domain;}
 neg {name=homelyfc.web.app; types=domain;}
 neg {name=homelyia.com; types=domain;}
-neg {name=homelyist.com; types=domain;}
 neg {name=homemachinegirl.biz; types=domain;}
 neg {name=homemail.xyz; types=domain;}
 neg {name=homemcheckpemeb.cf; types=domain;}
@@ -169187,6 +169215,7 @@ neg {name=horizoninvestment.ch; types=domain;}
 neg {name=horizonitsecurity.xyz; types=domain;}
 neg {name=horizonlegends.com; types=domain;}
 neg {name=horizons28.com; types=domain;}
+neg {name=horizonsmusic.co.uk; types=domain;}
 neg {name=horizontallypectoraltruthfully.com; types=domain;}
 neg {name=horizontfenster.de; types=domain;}
 neg {name=horizontix.de; types=domain;}
@@ -169916,7 +169945,6 @@ neg {name=househomefollow.biz; types=domain;}
 neg {name=houselar.com.br; types=domain;}
 neg {name=houselytouchspace.com; types=domain;}
 neg {name=houseof73frazier.press; types=domain;}
-neg {name=houseofbuys.de; types=domain;}
 neg {name=houseofho.com; types=domain;}
 neg {name=houseofjacks.dk; types=domain;}
 neg {name=houseofkids.fr; types=domain;}
@@ -175479,7 +175507,6 @@ neg {name=igmarsicontarcful.ga; types=domain;}
 neg {name=igmcmq.rest; types=domain;}
 neg {name=igmetall-meinung.de; types=domain;}
 neg {name=igmfyr.rest; types=domain;}
-neg {name=igmholdings.com; types=domain;}
 neg {name=igmiletag.tk; types=domain;}
 neg {name=igmveo.tokyo; types=domain;}
 neg {name=ignateignategranite.com; types=domain;}
@@ -177136,7 +177163,6 @@ neg {name=immediateedgecorp.biz; types=domain;}
 neg {name=immediateedgeplan.biz; types=domain;}
 neg {name=immediateedgetop.biz; types=domain;}
 neg {name=immediateera.com; types=domain;}
-neg {name=immediateeuraxai.org; types=domain;}
 neg {name=immediatefolex.com; types=domain;}
 neg {name=immediategran360.com; types=domain;}
 neg {name=immediategranimator.com; types=domain;}
@@ -177940,6 +177966,8 @@ neg {name=inbjdy.bar; types=domain;}
 neg {name=inblabisach.tk; types=domain;}
 neg {name=inblacmiddri.gq; types=domain;}
 neg {name=inblocjecsidum.gq; types=domain;}
+neg {name=inblocks-ai.com; types=domain;}
+neg {name=inblocks-ai.io; types=domain;}
 neg {name=inblufpimibull.tk; types=domain;}
 neg {name=inbmibesechlihous.tk; types=domain;}
 neg {name=inboconpeomet.cf; types=domain;}
@@ -181052,6 +181080,7 @@ neg {name=instasino1.fr; types=domain;}
 neg {name=instasino777.fr; types=domain;}
 neg {name=instasinocasino.fr; types=domain;}
 neg {name=instasinocasinos.fr; types=domain;}
+neg {name=instasinofrance.fr; types=domain;}
 neg {name=instasinoscasino.fr; types=domain;}
 neg {name=instasnap.fr; types=domain;}
 neg {name=instaspeedtest.com; types=domain;}
@@ -183050,6 +183079,7 @@ neg {name=isinsacin.tk; types=domain;}
 neg {name=isintanar.gq; types=domain;}
 neg {name=isintradalspeak.tk; types=domain;}
 neg {name=isinunocterva.tk; types=domain;}
+neg {name=isinwheel.de; types=domain;}
 neg {name=isiowh.bar; types=domain;}
 neg {name=isiowh.rest; types=domain;}
 neg {name=isipisi.online; types=domain;}
@@ -189534,6 +189564,7 @@ neg {name=jojobet-online-2026.com; types=domain;}
 neg {name=jojodiscount56.com; types=domain;}
 neg {name=jojodots.dk; types=domain;}
 neg {name=jojofish.com; types=domain;}
+neg {name=jojolikes.com; types=domain;}
 neg {name=jojoygta5.co.uk; types=domain;}
 neg {name=jojoygta5.org; types=domain;}
 neg {name=jojoyminecraft.com; types=domain;}
@@ -189583,6 +189614,7 @@ neg {name=joki-casino.fr; types=domain;}
 neg {name=jokicasino-fr.fr; types=domain;}
 neg {name=jokingbeatingresign.com; types=domain;}
 neg {name=joknxwu.rest; types=domain;}
+neg {name=joko-musik.com; types=domain;}
 neg {name=joktjn.tokyo; types=domain;}
 neg {name=jol21.rest; types=domain;}
 neg {name=jolamsneaker.com; types=domain;}
@@ -190995,6 +191027,7 @@ neg {name=juliuscasinos.fr; types=domain;}
 neg {name=juliusfr1.fr; types=domain;}
 neg {name=juliusfrance-fr.fr; types=domain;}
 neg {name=juliusfrance.fr; types=domain;}
+neg {name=juliuslavierstore.shop; types=domain;}
 neg {name=juliusofficial.fr; types=domain;}
 neg {name=juliusscasino.fr; types=domain;}
 neg {name=julmky.rest; types=domain;}
@@ -193268,6 +193301,7 @@ neg {name=kamchicangolumet.gq; types=domain;}
 neg {name=kamebabbthi.tk; types=domain;}
 neg {name=kameltcan.cf; types=domain;}
 neg {name=kamenice55.eu; types=domain;}
+neg {name=kamenik-at.de; types=domain;}
 neg {name=kamera89.com; types=domain;}
 neg {name=kameraffbutt.online; types=domain;}
 neg {name=kamerafluegel.de; types=domain;}
@@ -205811,6 +205845,7 @@ neg {name=legforfeit.com; types=domain;}
 neg {name=leggereapeso.it; types=domain;}
 neg {name=leggeroparis.fr; types=domain;}
 neg {name=leggingsslim.ee; types=domain;}
+neg {name=leggs-france.fr; types=domain;}
 neg {name=leggy.xyz; types=domain;}
 neg {name=leggygagbighearted.com; types=domain;}
 neg {name=leghaysusapba.ml; types=domain;}
@@ -206207,6 +206242,7 @@ neg {name=lekzuy.bar; types=domain;}
 neg {name=lekzwfz.bar; types=domain;}
 neg {name=lela-loren.top; types=domain;}
 neg {name=lela-star.top; types=domain;}
+neg {name=lelabo-outlet.fr; types=domain;}
 neg {name=lelakikacak.com; types=domain;}
 neg {name=lelakisac.tk; types=domain;}
 neg {name=lelalusavern.ml; types=domain;}
@@ -211533,7 +211569,6 @@ neg {name=livereader.dk; types=domain;}
 neg {name=liverfalsbu.web.app; types=domain;}
 neg {name=liverphomer.tk; types=domain;}
 neg {name=liverpooldigest.co.uk; types=domain;}
-neg {name=liverpoolfestivalgardens.shop; types=domain;}
 neg {name=liverpoolgear.shop; types=domain;}
 neg {name=lives5pussyz.top; types=domain;}
 neg {name=livescom.com; types=domain;}
@@ -212086,7 +212121,6 @@ neg {name=lkw-allrad.de; types=domain;}
 neg {name=lkw-reifenpanne.com; types=domain;}
 neg {name=lkw1o8.cyou; types=domain;}
 neg {name=lkwebs.info; types=domain;}
-neg {name=lkwpetru-shop.com; types=domain;}
 neg {name=lkx79u.shop; types=domain;}
 neg {name=lkx7nf.cyou; types=domain;}
 neg {name=lkxb9j.tokyo; types=domain;}
@@ -213460,6 +213494,7 @@ neg {name=lojacomprestore.com.br; types=domain;}
 neg {name=lojaeconoshop.com; types=domain;}
 neg {name=lojaluna.com; types=domain;}
 neg {name=lojapopstore.com.br; types=domain;}
+neg {name=lojasfirenzo.com; types=domain;}
 neg {name=lojasrafinno.com; types=domain;}
 neg {name=lojaterealo.ga; types=domain;}
 neg {name=lojaurbantrack.com; types=domain;}
@@ -217493,8 +217528,6 @@ neg {name=lyxmuye.com; types=domain;}
 neg {name=lyxmyz.com; types=domain;}
 neg {name=lyxnyfsm.cyou; types=domain;}
 neg {name=lyxopw.bar; types=domain;}
-neg {name=lyxorassetmanagement.com; types=domain;}
-neg {name=lyxorpro.com; types=domain;}
 neg {name=lyxvyk.tokyo; types=domain;}
 neg {name=lyxxyb168.com; types=domain;}
 neg {name=lyy4t.bar; types=domain;}
@@ -218933,6 +218966,7 @@ neg {name=madeezadifi.tk; types=domain;}
 neg {name=madeferaga.ga; types=domain;}
 neg {name=madeforfl.com; types=domain;}
 neg {name=madegslly.com; types=domain;}
+neg {name=madegsly.com; types=domain;}
 neg {name=madeingali.com; types=domain;}
 neg {name=madeinrussiastore.ru; types=domain;}
 neg {name=madeintheshademusic.buzz; types=domain;}
@@ -224701,7 +224735,6 @@ neg {name=mendlilosocho.cf; types=domain;}
 neg {name=mendmadisboibo.cf; types=domain;}
 neg {name=mendomareto.ga; types=domain;}
 neg {name=mendonanotma.tk; types=domain;}
-neg {name=mendoso.com; types=domain;}
 neg {name=mendouifenewmosil.tk; types=domain;}
 neg {name=mendrenenbersha.ga; types=domain;}
 neg {name=mendrulinkheadva.ga; types=domain;}
@@ -228059,7 +228092,6 @@ neg {name=minlaconlaral.ml; types=domain;}
 neg {name=minleotosingdes.tk; types=domain;}
 neg {name=minlibogakers.tk; types=domain;}
 neg {name=minlivireber.ml; types=domain;}
-neg {name=minmayloelay.online; types=domain;}
 neg {name=minmebosscepo.tk; types=domain;}
 neg {name=minmeidepti.tk; types=domain;}
 neg {name=minn01.cyou; types=domain;}
@@ -229661,7 +229693,6 @@ neg {name=mnserver1.com; types=domain;}
 neg {name=mnsf.net; types=domain;}
 neg {name=mnsx7t.tokyo; types=domain;}
 neg {name=mntadf.rest; types=domain;}
-neg {name=mntasest.lol; types=domain;}
 neg {name=mntbwr.cyou; types=domain;}
 neg {name=mntfejr.bar; types=domain;}
 neg {name=mntmbt.rest; types=domain;}
@@ -229760,7 +229791,6 @@ neg {name=mobefind-de.com; types=domain;}
 neg {name=mobefind.com; types=domain;}
 neg {name=mobel-lenk.shop; types=domain;}
 neg {name=mobel-lenk.store; types=domain;}
-neg {name=mobelbett.com; types=domain;}
 neg {name=mobelfurniturepk.com; types=domain;}
 neg {name=mobelimfreien.com; types=domain;}
 neg {name=mobelmagie.com; types=domain;}
@@ -230133,7 +230163,6 @@ neg {name=modelogedrepar.tk; types=domain;}
 neg {name=modelos.io; types=domain;}
 neg {name=modelosquetarojas.buzz; types=domain;}
 neg {name=modelpointstory.biz; types=domain;}
-neg {name=modeltoys-new.com; types=domain;}
 neg {name=modelwomanminute.bar; types=domain;}
 neg {name=modemepejettemp.tk; types=domain;}
 neg {name=modemist.de; types=domain;}
@@ -232334,6 +232363,7 @@ neg {name=moolesleidowhand.cf; types=domain;}
 neg {name=moon-bet.fr; types=domain;}
 neg {name=moon-ia.fr; types=domain;}
 neg {name=moon-kielce.pl; types=domain;}
+neg {name=moon-x.io; types=domain;}
 neg {name=moon10.com.co; types=domain;}
 neg {name=moonagedaydream.film; types=domain;}
 neg {name=moonbeetakone.tk; types=domain;}
@@ -236896,6 +236926,7 @@ neg {name=mytegtiteabu.cf; types=domain;}
 neg {name=mytelhandys.de; types=domain;}
 neg {name=myteqp.tokyo; types=domain;}
 neg {name=myternigssuanbela.tk; types=domain;}
+neg {name=myterrox.com; types=domain;}
 neg {name=mytester.org; types=domain;}
 neg {name=mytests.xyz; types=domain;}
 neg {name=mytf.fr; types=domain;}
@@ -236920,7 +236951,6 @@ neg {name=mytrackshield.com; types=domain;}
 neg {name=mytrcking.com; types=domain;}
 neg {name=mytrffcmpny.com; types=domain;}
 neg {name=mytruidenity.com; types=domain;}
-neg {name=mytrumerholz.shop; types=domain;}
 neg {name=mytsoftcompstonelac.gq; types=domain;}
 neg {name=mytuatea.cf; types=domain;}
 neg {name=mytuckshop.com; types=domain;}
@@ -239455,6 +239485,7 @@ neg {name=navigo-update.fr; types=domain;}
 neg {name=navigoiledefrance-mobilites.fr; types=domain;}
 neg {name=navilkundmarbra.tk; types=domain;}
 neg {name=navilternme.ml; types=domain;}
+neg {name=naviqo.fr; types=domain;}
 neg {name=navirexep.de; types=domain;}
 neg {name=navisionkurser.dk; types=domain;}
 neg {name=navjbs.rest; types=domain;}
@@ -241213,7 +241244,6 @@ neg {name=nesthounognico.tk; types=domain;}
 neg {name=nestigage.tk; types=domain;}
 neg {name=nestkraft.de; types=domain;}
 neg {name=nestleix.com; types=domain;}
-neg {name=nestleovae.com; types=domain;}
 neg {name=nestmatbautisna.cf; types=domain;}
 neg {name=nestmepegi.tk; types=domain;}
 neg {name=nestmylab.com; types=domain;}
@@ -242183,6 +242213,7 @@ neg {name=neuedamen.de; types=domain;}
 neg {name=neuertm7-vorwerk.com; types=domain;}
 neg {name=neuewohnaccessoires.de; types=domain;}
 neg {name=neuezimmer.at; types=domain;}
+neg {name=neuf-online.fr; types=domain;}
 neg {name=neufahrradprada.com; types=domain;}
 neg {name=neufalovemill.tk; types=domain;}
 neg {name=neufanvidencepho.gq; types=domain;}
@@ -244912,7 +244943,6 @@ neg {name=nimobemolider.ml; types=domain;}
 neg {name=nimocaltave.gq; types=domain;}
 neg {name=nimocarrea.ga; types=domain;}
 neg {name=nimodemunur.tk; types=domain;}
-neg {name=nimoil.de; types=domain;}
 neg {name=nimoleafmeboo.cf; types=domain;}
 neg {name=nimomitnaci.ml; types=domain;}
 neg {name=nimomoutenda.tk; types=domain;}
@@ -245530,7 +245560,6 @@ neg {name=nittin.my.id; types=domain;}
 neg {name=nittogeschaft.com; types=domain;}
 neg {name=nitudipirigh.ml; types=domain;}
 neg {name=nitursipecus.tk; types=domain;}
-neg {name=nituvisan.com; types=domain;}
 neg {name=nitwenosufavin.tk; types=domain;}
 neg {name=nityin.xyz; types=domain;}
 neg {name=niucligegadpros.gq; types=domain;}
@@ -247214,7 +247243,6 @@ neg {name=noradibacontsubs.ml; types=domain;}
 neg {name=noragorele.gq; types=domain;}
 neg {name=noraninuni.cf; types=domain;}
 neg {name=noraralibga.cf; types=domain;}
-neg {name=norarienshoppe.com; types=domain;}
 neg {name=norasesundto.ml; types=domain;}
 neg {name=noratinyourlife.it; types=domain;}
 neg {name=noraykibaji.com; types=domain;}
@@ -248900,6 +248928,7 @@ neg {name=ntnualvin.xyz; types=domain;}
 neg {name=ntnuvun.bar; types=domain;}
 neg {name=ntnvtg.shop; types=domain;}
 neg {name=ntnyrb.work; types=domain;}
+neg {name=ntoie.com; types=domain;}
 neg {name=ntolloudsthochectins.cf; types=domain;}
 neg {name=ntomrovennojor.ml; types=domain;}
 neg {name=ntonapverchachipra.ga; types=domain;}
@@ -252282,6 +252311,7 @@ neg {name=oelfuel.de; types=domain;}
 neg {name=oelhanse.com; types=domain;}
 neg {name=oelhub.com; types=domain;}
 neg {name=oelhub.de; types=domain;}
+neg {name=oelify.com; types=domain;}
 neg {name=oelino.de; types=domain;}
 neg {name=oeliui.tokyo; types=domain;}
 neg {name=oeliva.de; types=domain;}
@@ -256851,6 +256881,7 @@ neg {name=order-prime.fr; types=domain;}
 neg {name=order-primevideo.fr; types=domain;}
 neg {name=order-world.news; types=domain;}
 neg {name=orderagakis.tk; types=domain;}
+neg {name=ordercarecenter.shop; types=domain;}
 neg {name=orderedbeat.com; types=domain;}
 neg {name=orderflowers.xyz; types=domain;}
 neg {name=orderonceareanight.biz; types=domain;}
@@ -269274,6 +269305,7 @@ neg {name=pillgrinunuralre.tk; types=domain;}
 neg {name=pillhampperlded.tk; types=domain;}
 neg {name=pillharsedotdea.ga; types=domain;}
 neg {name=pilling.xyz; types=domain;}
+neg {name=pillintrip.com; types=domain;}
 neg {name=pillkelareby.tk; types=domain;}
 neg {name=pilllabloreni.cf; types=domain;}
 neg {name=pillmelosandpink.ml; types=domain;}
@@ -277791,7 +277823,6 @@ neg {name=produits-prime.fr; types=domain;}
 neg {name=produitsprime.fr; types=domain;}
 neg {name=produkt360.eu; types=domain;}
 neg {name=produktionsskolen.dk; types=domain;}
-neg {name=produkttests-sicherheitskamera.de; types=domain;}
 neg {name=produnecbracun.ga; types=domain;}
 neg {name=produnindebora.tk; types=domain;}
 neg {name=produnosadib.tk; types=domain;}
@@ -288648,6 +288679,7 @@ neg {name=radpfa.rest; types=domain;}
 neg {name=radrax.com; types=domain;}
 neg {name=radrudel.de; types=domain;}
 neg {name=radsarepic.ml; types=domain;}
+neg {name=radselect.de; types=domain;}
 neg {name=radsoowoltiolanra.tk; types=domain;}
 neg {name=radspafalsfave.tk; types=domain;}
 neg {name=radsport-viernheim.de; types=domain;}
@@ -289120,6 +289152,7 @@ neg {name=raiscoraseqspirnia.tk; types=domain;}
 neg {name=raiseaficonpo.tk; types=domain;}
 neg {name=raisedeadseemthings.bar; types=domain;}
 neg {name=raisedtrial.com; types=domain;}
+neg {name=raisefx.com; types=domain;}
 neg {name=raisehittowards.bar; types=domain;}
 neg {name=raiseitstonight.biz; types=domain;}
 neg {name=raiselifephysical.biz; types=domain;}
@@ -293340,7 +293373,6 @@ neg {name=reifendienst-notdienst.jimdosite.com; types=domain;}
 neg {name=reifenpmiviva.cf; types=domain;}
 neg {name=reifenritter.com; types=domain;}
 neg {name=reifenservice-frankreich.fr; types=domain;}
-neg {name=reifenvaro.com; types=domain;}
 neg {name=reifibgoodsdito.gq; types=domain;}
 neg {name=reifiltrahyd.gq; types=domain;}
 neg {name=reifirmpercontfighleb.tk; types=domain;}
@@ -294967,6 +294999,7 @@ neg {name=replicauhrenx.de; types=domain;}
 neg {name=replicawatchesforsale.re; types=domain;}
 neg {name=replicawatchforsale.re; types=domain;}
 neg {name=replifamolab.gq; types=domain;}
+neg {name=replik-uhren.com; types=domain;}
 neg {name=replikuhrenshop.de; types=domain;}
 neg {name=repliqueburberry.fr; types=domain;}
 neg {name=repliquecartier.fr; types=domain;}
@@ -305782,6 +305815,7 @@ neg {name=safe-prime.fr; types=domain;}
 neg {name=safe-streamline.com; types=domain;}
 neg {name=safe-telecom.ru; types=domain;}
 neg {name=safe-web-redirect.com; types=domain;}
+neg {name=safebestar.shop; types=domain;}
 neg {name=safebikesa.com; types=domain;}
 neg {name=safeboxs.xyz; types=domain;}
 neg {name=safebrowseworld.com; types=domain;}
@@ -306088,6 +306122,7 @@ neg {name=sal88.cn; types=domain;}
 neg {name=sal9j.cyou; types=domain;}
 neg {name=salaaka.xyz; types=domain;}
 neg {name=salahol.cf; types=domain;}
+neg {name=salalami.shop; types=domain;}
 neg {name=salalite.tk; types=domain;}
 neg {name=salalumcata.cf; types=domain;}
 neg {name=salam-moradi.web.app; types=domain;}
@@ -311157,6 +311192,7 @@ neg {name=selfpotoroside.tk; types=domain;}
 neg {name=selfprisovsanihub.tk; types=domain;}
 neg {name=selfprobputa.gq; types=domain;}
 neg {name=selfrenmilipha.tk; types=domain;}
+neg {name=selfridges.com; types=domain;}
 neg {name=selfring.ml; types=domain;}
 neg {name=selfseatacouges.cf; types=domain;}
 neg {name=selfslobamtu.tk; types=domain;}
@@ -311999,7 +312035,6 @@ neg {name=serenearwa.gq; types=domain;}
 neg {name=sereneify.com; types=domain;}
 neg {name=serenitybookshop.com; types=domain;}
 neg {name=serenitycompute.com; types=domain;}
-neg {name=serenorstock.com; types=domain;}
 neg {name=sereog.xyz; types=domain;}
 neg {name=sereparktedendu.tk; types=domain;}
 neg {name=sererakea.tk; types=domain;}
@@ -314638,6 +314673,7 @@ neg {name=shiny-wildsfr.fr; types=domain;}
 neg {name=shiny-wildsfrance.fr; types=domain;}
 neg {name=shinybikes.com; types=domain;}
 neg {name=shinyflakes.de; types=domain;}
+neg {name=shinyhair.de; types=domain;}
 neg {name=shinywilds-fr.fr; types=domain;}
 neg {name=shinywilds-online.fr; types=domain;}
 neg {name=shinywildscas1no-fr.fr; types=domain;}
@@ -314786,7 +314822,6 @@ neg {name=shop.degussa-goldhandel.de; types=domain;}
 neg {name=shop.deveri.de; types=domain;}
 neg {name=shop.garten-forst-technik-demmel.de; types=domain;}
 neg {name=shop.gertab.de; types=domain;}
-neg {name=shop.shinyhair.de; types=domain;}
 neg {name=shop.shopcider.com; types=domain;}
 neg {name=shop.tegeler.com; types=domain;}
 neg {name=shop.uifuifx.shop; types=domain;}
@@ -314854,6 +314889,7 @@ neg {name=shopluviva.de; types=domain;}
 neg {name=shoplyo-deal.site; types=domain;}
 neg {name=shopmaincharacterpress.com; types=domain;}
 neg {name=shopmaxusersatzteile.shop; types=domain;}
+neg {name=shopmaxxs.com; types=domain;}
 neg {name=shopmeble.pl; types=domain;}
 neg {name=shopmotorbikeparts.com; types=domain;}
 neg {name=shopmyprime.fr; types=domain;}
@@ -318920,6 +318956,7 @@ neg {name=slovenska-lekaren.com; types=domain;}
 neg {name=slovenska.si; types=domain;}
 neg {name=slovenskolekaren.com; types=domain;}
 neg {name=slovenskolekaren.sk; types=domain;}
+neg {name=slovenvs.best; types=domain;}
 neg {name=slovesorschemen.tk; types=domain;}
 neg {name=slovgetimotobo.cf; types=domain;}
 neg {name=slovivndetaphem.tk; types=domain;}
@@ -321442,7 +321479,6 @@ neg {name=sol; types=domain;}
 neg {name=sol-casino.fr; types=domain;}
 neg {name=solacacontdisc.cf; types=domain;}
 neg {name=solacbechslaneede.gq; types=domain;}
-neg {name=solacebeauty.shop; types=domain;}
 neg {name=solagoshop.de; types=domain;}
 neg {name=solair.xyz; types=domain;}
 neg {name=solanabeach.xyz; types=domain;}
@@ -321515,7 +321551,6 @@ neg {name=solarwind-shop.com; types=domain;}
 neg {name=solarwindow.fr; types=domain;}
 neg {name=solarytic.com; types=domain;}
 neg {name=solaryx-lumen.com; types=domain;}
-neg {name=solas-anlagen.com; types=domain;}
 neg {name=solasilria.tk; types=domain;}
 neg {name=solatymes.tk; types=domain;}
 neg {name=solaventai.ml; types=domain;}
@@ -326026,6 +326061,7 @@ neg {name=stanlecolmimasi.tk; types=domain;}
 neg {name=stanlemistblamhold.tk; types=domain;}
 neg {name=stanlevikesmu.tk; types=domain;}
 neg {name=stanley-france.fr; types=domain;}
+neg {name=stanley1913.com; types=domain;}
 neg {name=stanleybet-casino.fr; types=domain;}
 neg {name=stanleybetcasino.fr; types=domain;}
 neg {name=stanleycup.com.de; types=domain;}
@@ -326350,7 +326386,6 @@ neg {name=startoolrasureli.ga; types=domain;}
 neg {name=startoptions.com; types=domain;}
 neg {name=startoucyclworlfark.gq; types=domain;}
 neg {name=startprimevid.fr; types=domain;}
-neg {name=startrade.co; types=domain;}
 neg {name=startrend.co.uk; types=domain;}
 neg {name=startroomsrichs.rest; types=domain;}
 neg {name=starttostory.com; types=domain;}
@@ -327721,7 +327756,6 @@ neg {name=stoeks8.work; types=domain;}
 neg {name=stoertebekkerbeauty.shop; types=domain;}
 neg {name=stofcelcoberpotuff.ml; types=domain;}
 neg {name=stoff-heim.com; types=domain;}
-neg {name=stoffbiotop.com; types=domain;}
 neg {name=stoffweltenshop.com; types=domain;}
 neg {name=stofmutter.dk; types=domain;}
 neg {name=stogefimsporadgeo.gq; types=domain;}
@@ -328399,7 +328433,6 @@ neg {name=strips7q.info; types=domain;}
 neg {name=strips9sweet.fun; types=domain;}
 neg {name=stripsv1.pw; types=domain;}
 neg {name=striptic.be; types=domain;}
-neg {name=strittmatter-versicherung.de; types=domain;}
 neg {name=strivecreatives.com; types=domain;}
 neg {name=strivingo.de; types=domain;}
 neg {name=strivon.nl; types=domain;}
@@ -330520,7 +330553,6 @@ neg {name=sunlive.com; types=domain;}
 neg {name=sunlocu.cf; types=domain;}
 neg {name=sunlogic.fr; types=domain;}
 neg {name=sunlogy.fr; types=domain;}
-neg {name=sunlu--resin.com; types=domain;}
 neg {name=sunlu-printing.com; types=domain;}
 neg {name=sunmolettodelo.tk; types=domain;}
 neg {name=sunmumu.com; types=domain;}
@@ -332409,7 +332441,6 @@ neg {name=swissalpha.io; types=domain;}
 neg {name=swisscorummanagement.com; types=domain;}
 neg {name=swisse-pro.fr; types=domain;}
 neg {name=swissedgponbipyt.gq; types=domain;}
-neg {name=swissepargne.com; types=domain;}
 neg {name=swisslide.fr; types=domain;}
 neg {name=swisslif.fr; types=domain;}
 neg {name=swisslife-contact.fr; types=domain;}
@@ -333041,6 +333072,7 @@ neg {name=synthesys.io; types=domain;}
 neg {name=synthgormpastrua.cf; types=domain;}
 neg {name=synthlasreloste.tk; types=domain;}
 neg {name=synthographie.fr; types=domain;}
+neg {name=synthplatformtrust.click; types=domain;}
 neg {name=synthroid.fr; types=domain;}
 neg {name=synthtiniraraje.tk; types=domain;}
 neg {name=syntretstattwitna.ga; types=domain;}
@@ -337941,7 +337973,6 @@ neg {name=technicalustad.com; types=domain;}
 neg {name=technicalways.com; types=domain;}
 neg {name=technicianemphasize.com; types=domain;}
 neg {name=technicqa.com; types=domain;}
-neg {name=technik-markt.net; types=domain;}
 neg {name=technik-schnaeppchen-shop.de; types=domain;}
 neg {name=technikambiente-gmbh.de; types=domain;}
 neg {name=technikcenter24.com; types=domain;}
@@ -340986,7 +341017,6 @@ neg {name=teveo-germany.de; types=domain;}
 neg {name=teveo-shops.fr; types=domain;}
 neg {name=teveofranceshop.fr; types=domain;}
 neg {name=teveofrancestore.fr; types=domain;}
-neg {name=teveogermany.com; types=domain;}
 neg {name=teveoleggings.fr; types=domain;}
 neg {name=teveoosterreich.at; types=domain;}
 neg {name=teveoproducts.com; types=domain;}
@@ -345309,6 +345339,7 @@ neg {name=tikowano.ml; types=domain;}
 neg {name=tikstock.com; types=domain;}
 neg {name=tiktak-bet.fr; types=domain;}
 neg {name=tiktak188sgp.com; types=domain;}
+neg {name=tiktakbet-france.fr; types=domain;}
 neg {name=tiktok.do; types=domain;}
 neg {name=tiktok.re; types=domain;}
 neg {name=tiktok.wf; types=domain;}
@@ -348267,6 +348298,7 @@ neg {name=tmabyq.tokyo; types=domain;}
 neg {name=tmadniuh.xyz; types=domain;}
 neg {name=tmakgotostura.ml; types=domain;}
 neg {name=tmakrerpprocrecri.gq; types=domain;}
+neg {name=tmallgrace.com; types=domain;}
 neg {name=tmallshua.com; types=domain;}
 neg {name=tmanet.info; types=domain;}
 neg {name=tmanpenarawatch.tk; types=domain;}
@@ -348822,7 +348854,6 @@ neg {name=todiscdabbjeniwa.ml; types=domain;}
 neg {name=todissilarea.ml; types=domain;}
 neg {name=toditedezen.tk; types=domain;}
 neg {name=toditisubsukun.tk; types=domain;}
-neg {name=todo-para-embarcaciones.com; types=domain;}
 neg {name=todoandroid.es; types=domain;}
 neg {name=todoarboles.com; types=domain;}
 neg {name=todocalculadoras.com.ar; types=domain;}
@@ -351096,6 +351127,7 @@ neg {name=track.traffic.club; types=domain;}
 neg {name=track.vcdc.com; types=domain;}
 neg {name=track01.top; types=domain;}
 neg {name=track24.eu; types=domain;}
+neg {name=track718.us; types=domain;}
 neg {name=trackallnotifrewa.com; types=domain;}
 neg {name=trackao.com; types=domain;}
 neg {name=trackaphone.eu; types=domain;}
@@ -354273,6 +354305,7 @@ neg {name=trustmedz.com; types=domain;}
 neg {name=trustonamedia.com; types=domain;}
 neg {name=trustonlinepharmacy.com; types=domain;}
 neg {name=trustpharm.to; types=domain;}
+neg {name=trustpharmsonline.com; types=domain;}
 neg {name=trustpilot-fr.fr; types=domain;}
 neg {name=trustss.com; types=domain;}
 neg {name=trustup.online; types=domain;}
@@ -360988,7 +361021,6 @@ neg {name=unipapemtranup.tk; types=domain;}
 neg {name=unipbusoundcharci.ml; types=domain;}
 neg {name=unipeg.xyz; types=domain;}
 neg {name=unipfesrelide.tk; types=domain;}
-neg {name=uniqa-alternatives.com; types=domain;}
 neg {name=uniqarch.net; types=domain;}
 neg {name=uniqleo.fr; types=domain;}
 neg {name=uniqlo-fr.fr; types=domain;}
@@ -361205,7 +361237,6 @@ neg {name=universalnamegenerator.com; types=domain;}
 neg {name=universalpacoche.es; types=domain;}
 neg {name=universalprotection.de; types=domain;}
 neg {name=universalstudioshollywood.fr; types=domain;}
-neg {name=universaltrade.io; types=domain;}
 neg {name=universdesjouetsfr.fr; types=domain;}
 neg {name=universdumaillot.fr; types=domain;}
 neg {name=universelturf.com; types=domain;}
@@ -363273,6 +363304,7 @@ neg {name=useaserver.net; types=domain;}
 neg {name=usebalsamicvinegar.com; types=domain;}
 neg {name=usebrainonline.com; types=domain;}
 neg {name=usebridal.xyz; types=domain;}
+neg {name=usecarly.com; types=domain;}
 neg {name=usecouplesalthough.biz; types=domain;}
 neg {name=usecra.bar; types=domain;}
 neg {name=used-cnc-locator.buzz; types=domain;}
@@ -368082,6 +368114,7 @@ neg {name=velora-officiel.fr; types=domain;}
 neg {name=veloracasino.fr; types=domain;}
 neg {name=velorawellnessshop.com; types=domain;}
 neg {name=velorgain.com; types=domain;}
+neg {name=velorin.de; types=domain;}
 neg {name=veloroil.de; types=domain;}
 neg {name=veloskapedbicha.tk; types=domain;}
 neg {name=velotancerou.tk; types=domain;}
@@ -375865,7 +375898,6 @@ neg {name=volkknoctexpflut.tk; types=domain;}
 neg {name=volklmaspurmusclo.cf; types=domain;}
 neg {name=volkribatomogna.cf; types=domain;}
 neg {name=volksbnk-online-zentrum.xyz; types=domain;}
-neg {name=volkskuchen.com; types=domain;}
 neg {name=volksvagen.fr; types=domain;}
 neg {name=volkswagen-group-fleet-solutions.fr; types=domain;}
 neg {name=volkswagen-group.fr; types=domain;}
@@ -381365,6 +381397,7 @@ neg {name=webtoonxyz.co.uk; types=domain;}
 neg {name=webtoonxyz.org; types=domain;}
 neg {name=webtosawstocasgolf.cf; types=domain;}
 neg {name=webtracksecurity.com; types=domain;}
+neg {name=webtrader-ai.com; types=domain;}
 neg {name=webtrader.aeratiqos.com; types=domain;}
 neg {name=webtrader.aptos-ai.net; types=domain;}
 neg {name=webtrader.capexgo.net; types=domain;}
