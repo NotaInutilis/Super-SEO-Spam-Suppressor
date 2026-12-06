@@ -45574,6 +45574,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.arlequincasinofr.fr/*
 *://*.arlequincasinofrance.fr/*
 *://*.arlequincasinos.fr/*
+*://*.arlequinfinance.com/*
 *://*.arlequininvest.io/*
 *://*.arlesmibersi.gq/*
 *://*.arletti.fr/*
@@ -64578,6 +64579,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.boomzino-casino.fr/*
 *://*.boomzino-fr.fr/*
 *://*.boomzinocasino.fr/*
+*://*.boon.so/*
 *://*.boonapamcicomp.tk/*
 *://*.booncanommaihae.tk/*
 *://*.boonconsfecno.tk/*
@@ -83062,6 +83064,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.chyrsconcompranomag.tk/*
 *://*.chyrsmilgtraccornta.ga/*
 *://*.chyrstoramtiocer.gq/*
+*://*.chyshkala.com/*
 *://*.chystingsalatac.tk/*
 *://*.chyutireste.tk/*
 *://*.chyuyv.bar/*
@@ -96637,6 +96640,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.cszvla.bar/*
 *://*.cszvla.rest/*
 *://*.cszxbd.tokyo/*
+*://*.ct-broker.com/*
 *://*.ct07j5.cyou/*
 *://*.ct0bma.cyou/*
 *://*.ct0gi69.cyou/*
@@ -129518,6 +129522,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.exfecanciesidit.tk/*
 *://*.exfiberriso.tk/*
 *://*.exfibumbbola.gq/*
+*://*.exfinances.com/*
 *://*.exfipuhor.cf/*
 *://*.exfirbauprofwohnhist.tk/*
 *://*.exfitanire.cf/*
@@ -198114,6 +198119,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.kmgfl5f.cyou/*
 *://*.kmgmwbb.bar/*
 *://*.kmgr-shop.com/*
+*://*.kmgr.store/*
 *://*.kmh188.shop/*
 *://*.kmhanas.gq/*
 *://*.kmhcoq.tokyo/*
@@ -233982,6 +233988,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.move-prime.fr/*
 *://*.move-quick.life/*
 *://*.movedv.cn/*
+*://*.moveislar.com/*
 *://*.movementdetail.com/*
 *://*.movementhandssystem.biz/*
 *://*.movementkoeln.de/*
@@ -289562,7 +289569,6 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.radswadzacuma.gq/*
 *://*.radteiledeal.com/*
 *://*.radthqk.bar/*
-*://*.radtrikotoutlet.de/*
 *://*.radtrikottourdefrance.de/*
 *://*.radumadmotabta.ga/*
 *://*.raduncoten.tk/*
@@ -358988,6 +358994,7 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.ubomborechic.tk/*
 *://*.uboraretab.ga/*
 *://*.uborka.com.ru/*
+*://*.ubos.tech/*
 *://*.ubowbcz.bar/*
 *://*.ubowmk.shop/*
 *://*.ubowto.tokyo/*
@@ -411934,12 +411941,13 @@ homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
 *://*.toon-saiki.com/link.php?url=*
 *://*.unicom.mx/micrositios.aspx?i=*
 host *= "btc"
+host *= "dusklight"
 host *= "magisk"
 host *= "nft"
 host *= "optiscaler"
 host ^= "ai." i
 title *= "ecco un articolo" i
-title *= "ending explained" ihost *= "dusklight"
+title *= "ending explained" i
 title *= "got fed up" & title *= "so I built my own"
 title *= "here's an article about" i
 title *= "powered" i & title *= "AI"
