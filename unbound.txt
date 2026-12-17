@@ -42046,6 +42046,7 @@ local-zone: "anmultefoun.tk" always_refuse
 local-zone: "anmurviele.ga" always_refuse
 local-zone: "anmuwanling.tk" always_refuse
 local-zone: "anmy6y.cyou" always_refuse
+local-zone: "anna-archive.cc" always_refuse
 local-zone: "anna-kendrick-hot.top" always_refuse
 local-zone: "anna1blog.cam" always_refuse
 local-zone: "anna1blog.store" always_refuse
@@ -42068,8 +42069,17 @@ local-zone: "annamodecostumes.website" always_refuse
 local-zone: "annanebankza.gq" always_refuse
 local-zone: "annapilopersa.tk" always_refuse
 local-zone: "annareitman.info" always_refuse
+local-zone: "annas-archive.info" always_refuse
+local-zone: "annas-archive.io" always_refuse
+local-zone: "annas-archive.is" always_refuse
 local-zone: "annas-archive.li" always_refuse
+local-zone: "annas-archive.mx" always_refuse
 local-zone: "annas-archive.pm" always_refuse
+local-zone: "annasarchive.co" always_refuse
+local-zone: "annasarchive.info" always_refuse
+local-zone: "annasarchive.io" always_refuse
+local-zone: "annasarchive.world" always_refuse
+local-zone: "annasarchive.xyz" always_refuse
 local-zone: "annaskateclub.ee" always_refuse
 local-zone: "annawasij.pl" always_refuse
 local-zone: "annawelpen.de" always_refuse
@@ -62189,6 +62199,7 @@ local-zone: "blockblast.dev" always_refuse
 local-zone: "blockblast.es" always_refuse
 local-zone: "blockblast.fr" always_refuse
 local-zone: "blockblast.free" always_refuse
+local-zone: "blockblast.game" always_refuse
 local-zone: "blockblast.org" always_refuse
 local-zone: "blockblast.vip" always_refuse
 local-zone: "blockblast2.io" always_refuse
@@ -208563,6 +208574,7 @@ local-zone: "libraiitaliani.it" always_refuse
 local-zone: "libraire.ai" always_refuse
 local-zone: "librairie-passages.fr" always_refuse
 local-zone: "librairieetoilescintillante.fr" always_refuse
+local-zone: "librarygenesis.net" always_refuse
 local-zone: "librarygentlemanwildlife.com" always_refuse
 local-zone: "librarygooseintoxicate.com" always_refuse
 local-zone: "libraryonlj.web.app" always_refuse
@@ -251631,7 +251643,6 @@ local-zone: "ocqz1f.cyou" always_refuse
 local-zone: "ocqzqcv.cn" always_refuse
 local-zone: "ocrafalking.tk" always_refuse
 local-zone: "ocrareakesa.tk" always_refuse
-local-zone: "ocre.vshn.ch" always_refuse
 local-zone: "ocrepsahardbitra.tk" always_refuse
 local-zone: "ocrgp.bar" always_refuse
 local-zone: "ocrhmq.rest" always_refuse
@@ -337340,6 +337351,7 @@ local-zone: "teambike-hamburg.de" always_refuse
 local-zone: "teamdehaas.buzz" always_refuse
 local-zone: "teamdiranto.ga" always_refuse
 local-zone: "teamdownnahor.cf" always_refuse
+local-zone: "teamfortress2shop.com" always_refuse
 local-zone: "teamhallsilliocor.ml" always_refuse
 local-zone: "teamhelle.dk" always_refuse
 local-zone: "teammotionsfeltet.dk" always_refuse
