@@ -594,6 +594,7 @@
 # Sites that have .art domain extension
 0.0.0.0 6open.art
 0.0.0.0 6pen.art
+0.0.0.0 a1.art
 0.0.0.0 ai-art-generator.art
 0.0.0.0 ai-concept.art
 0.0.0.0 ai-generated.art
@@ -2611,6 +2612,7 @@
 # Sites that have .art domain extension
 0.0.0.0 www.6open.art
 0.0.0.0 www.6pen.art
+0.0.0.0 www.a1.art
 0.0.0.0 www.ai-art-generator.art
 0.0.0.0 www.ai-concept.art
 0.0.0.0 www.ai-generated.art
