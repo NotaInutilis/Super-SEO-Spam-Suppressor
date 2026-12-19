@@ -49666,6 +49666,7 @@ local-zone: "avendreoualouer.fr" always_refuse
 local-zone: "avendresalouer.fr" always_refuse
 local-zone: "avene-fr.fr" always_refuse
 local-zone: "avenefr.fr" always_refuse
+local-zone: "avenefrance.fr" always_refuse
 local-zone: "avenes.at" always_refuse
 local-zone: "avenexco.com" always_refuse
 local-zone: "avenging.best" always_refuse
@@ -51720,6 +51721,8 @@ local-zone: "backfibmilnchenscoter.ga" always_refuse
 local-zone: "backfiripanali.ga" always_refuse
 local-zone: "backflattabcore.cf" always_refuse
 local-zone: "backfoottama.tk" always_refuse
+local-zone: "backformen-onsale.com" always_refuse
+local-zone: "backformen-shop.com" always_refuse
 local-zone: "backforwebsgetu.ga" always_refuse
 local-zone: "backfreefisulit.tk" always_refuse
 local-zone: "backfumosaraca.cf" always_refuse
@@ -58094,6 +58097,7 @@ local-zone: "betwest1.fr" always_refuse
 local-zone: "betwin-casino.fr" always_refuse
 local-zone: "betwin360.fr" always_refuse
 local-zone: "betwin360casino.fr" always_refuse
+local-zone: "betwinner-casino.fr" always_refuse
 local-zone: "betwinner-ua.com" always_refuse
 local-zone: "betwinner-ukraine.com" always_refuse
 local-zone: "betwinnercasino.fr" always_refuse
@@ -58243,6 +58247,7 @@ local-zone: "beystacdubbmant.tk" always_refuse
 local-zone: "beyswapsubte.cf" always_refuse
 local-zone: "beyyhj.bar" always_refuse
 local-zone: "bezavedilen.tk" always_refuse
+local-zone: "beze.co" always_refuse
 local-zone: "bezhao1p13.com" always_refuse
 local-zone: "beziddi.com" always_refuse
 local-zone: "beziehungspersoenlichkeit.de" always_refuse
@@ -71020,11 +71025,13 @@ local-zone: "caandyspinz.fr" always_refuse
 local-zone: "caanland.my.id" always_refuse
 local-zone: "caashed.fr" always_refuse
 local-zone: "caasino777.fr" always_refuse
+local-zone: "caasinostars.fr" always_refuse
 local-zone: "caasinozer-fr.fr" always_refuse
 local-zone: "caasqk.tokyo" always_refuse
 local-zone: "caatlantiquevendee.fr" always_refuse
 local-zone: "caayrvd.tokyo" always_refuse
 local-zone: "caazeus.fr" always_refuse
+local-zone: "cab-outlet.fr" always_refuse
 local-zone: "cab4xko.tokyo" always_refuse
 local-zone: "cabaconciapros.ga" always_refuse
 local-zone: "cabaia-france.fr" always_refuse
@@ -74444,6 +74451,7 @@ local-zone: "casino-betriot.fr" always_refuse
 local-zone: "casino-betriviera.fr" always_refuse
 local-zone: "casino-betsio.fr" always_refuse
 local-zone: "casino-betting-news.fr" always_refuse
+local-zone: "casino-betwinner.fr" always_refuse
 local-zone: "casino-bety.fr" always_refuse
 local-zone: "casino-betzino.fr" always_refuse
 local-zone: "casino-blitz.fr" always_refuse
@@ -74454,6 +74462,7 @@ local-zone: "casino-cafeteria.fr" always_refuse
 local-zone: "casino-candyspinz.fr" always_refuse
 local-zone: "casino-captainjack.fr" always_refuse
 local-zone: "casino-casea.fr" always_refuse
+local-zone: "casino-casinia.fr" always_refuse
 local-zone: "casino-casinoextra.fr" always_refuse
 local-zone: "casino-casinolab.fr" always_refuse
 local-zone: "casino-casinozer-fr.fr" always_refuse
@@ -74465,6 +74474,7 @@ local-zone: "casino-cheri-fr.fr" always_refuse
 local-zone: "casino-classic.fr" always_refuse
 local-zone: "casino-clic.fr" always_refuse
 local-zone: "casino-coin.fr" always_refuse
+local-zone: "casino-cosmobet.fr" always_refuse
 local-zone: "casino-crazyking.fr" always_refuse
 local-zone: "casino-cresus-enligne.fr" always_refuse
 local-zone: "casino-crownplay.fr" always_refuse
@@ -74568,6 +74578,7 @@ local-zone: "casino-malina.fr" always_refuse
 local-zone: "casino-manga.fr" always_refuse
 local-zone: "casino-mega-dice.fr" always_refuse
 local-zone: "casino-megawin.fr" always_refuse
+local-zone: "casino-melbet.fr" always_refuse
 local-zone: "casino-millioner-fr.fr" always_refuse
 local-zone: "casino-millioner.fr" always_refuse
 local-zone: "casino-millionz-france.fr" always_refuse
@@ -74647,6 +74658,7 @@ local-zone: "casino-supabet.fr" always_refuse
 local-zone: "casino-superspin.fr" always_refuse
 local-zone: "casino-sweepstakes-france.fr" always_refuse
 local-zone: "casino-tenbet.fr" always_refuse
+local-zone: "casino-tenobet.fr" always_refuse
 local-zone: "casino-thor.fr" always_refuse
 local-zone: "casino-thorfortune.fr" always_refuse
 local-zone: "casino-tikitaka.fr" always_refuse
@@ -85838,6 +85850,7 @@ local-zone: "climanbagi.tk" always_refuse
 local-zone: "climanernired.cf" always_refuse
 local-zone: "climannerwealth.tk" always_refuse
 local-zone: "climantreesawro.tk" always_refuse
+local-zone: "climaoutletonline.fr" always_refuse
 local-zone: "climas.online" always_refuse
 local-zone: "climascrusvermi.gq" always_refuse
 local-zone: "climatecontrolengineering.com" always_refuse
@@ -90226,7 +90239,10 @@ local-zone: "conforfcentanire.gq" always_refuse
 local-zone: "conformcashier.com" always_refuse
 local-zone: "conforme-interieurgouv.fr" always_refuse
 local-zone: "conformite-ants.fr" always_refuse
+local-zone: "conformite-auchan.fr" always_refuse
 local-zone: "conformite-boursorama.fr" always_refuse
+local-zone: "conformite-carrefour.fr" always_refuse
+local-zone: "conformite-eleclerc.fr" always_refuse
 local-zone: "conformite-fortuneo.fr" always_refuse
 local-zone: "conformite-interieurgouv.fr" always_refuse
 local-zone: "conformite-lbp.fr" always_refuse
@@ -92213,6 +92229,7 @@ local-zone: "coolzino-fra.fr" always_refuse
 local-zone: "coolzino-france-fr.fr" always_refuse
 local-zone: "coolzino-online.fr" always_refuse
 local-zone: "coolzino3.fr" always_refuse
+local-zone: "coolzino8.fr" always_refuse
 local-zone: "coolzinocasina.fr" always_refuse
 local-zone: "coolzinocasino-fr.fr" always_refuse
 local-zone: "coolzinocasino1.fr" always_refuse
@@ -92224,6 +92241,7 @@ local-zone: "coolzinofr.fr" always_refuse
 local-zone: "coolzinofr1.fr" always_refuse
 local-zone: "coolzinofrance-fr.fr" always_refuse
 local-zone: "coolzinofrance.fr" always_refuse
+local-zone: "coolzinoplay-fr.fr" always_refuse
 local-zone: "coolzinos.fr" always_refuse
 local-zone: "coolzinoscasino.fr" always_refuse
 local-zone: "coolzy.com" always_refuse
@@ -92908,6 +92926,7 @@ local-zone: "cosmo-betcasino.fr" always_refuse
 local-zone: "cosmo96decreas.kim" always_refuse
 local-zone: "cosmobet-casino.fr" always_refuse
 local-zone: "cosmobet-casinos.fr" always_refuse
+local-zone: "cosmobet-online.fr" always_refuse
 local-zone: "cosmographix.it" always_refuse
 local-zone: "cosmolovonisar.ml" always_refuse
 local-zone: "cosmopolian.fr" always_refuse
@@ -112598,11 +112617,14 @@ local-zone: "dragonia-fr.fr" always_refuse
 local-zone: "dragonia-game.fr" always_refuse
 local-zone: "dragonia-mobile.fr" always_refuse
 local-zone: "dragonia-slots.fr" always_refuse
+local-zone: "dragonia9.fr" always_refuse
 local-zone: "dragoniacasino-enligne.fr" always_refuse
 local-zone: "dragoniacasino-fr.fr" always_refuse
 local-zone: "dragoniacasino.fr" always_refuse
 local-zone: "dragoniacasinos.fr" always_refuse
 local-zone: "dragoniaofficial.fr" always_refuse
+local-zone: "dragoniaplay-fr.fr" always_refuse
+local-zone: "dragoniaplay.fr" always_refuse
 local-zone: "dragonmining.pw" always_refuse
 local-zone: "dragonmoneyfr.fr" always_refuse
 local-zone: "dragonmoneys.fr" always_refuse
@@ -127822,6 +127844,8 @@ local-zone: "euroemarket.com" always_refuse
 local-zone: "eurofasthost0c2mrwaa.biz" always_refuse
 local-zone: "eurofasthostmwge52zq.biz" always_refuse
 local-zone: "eurofinsmesanalyses.fr" always_refuse
+local-zone: "eurofortune-fr.fr" always_refuse
+local-zone: "eurofortune6.fr" always_refuse
 local-zone: "euroglycoarrays.eu" always_refuse
 local-zone: "euroholz.store" always_refuse
 local-zone: "euroidol.fr" always_refuse
@@ -136082,6 +136106,7 @@ local-zone: "fisbsardegna.org" always_refuse
 local-zone: "fiscal-paradis.fr" always_refuse
 local-zone: "fiscalusing.com" always_refuse
 local-zone: "fiscgouv.fr" always_refuse
+local-zone: "fischenladen.com" always_refuse
 local-zone: "fischenmarken.com" always_refuse
 local-zone: "fischerfashion.com" always_refuse
 local-zone: "fischestwallpathea.gq" always_refuse
@@ -140415,6 +140440,7 @@ local-zone: "fr-madcasino.fr" always_refuse
 local-zone: "fr-madnix.fr" always_refuse
 local-zone: "fr-mafia.fr" always_refuse
 local-zone: "fr-mafiacasino-telecharger.fr" always_refuse
+local-zone: "fr-magicalspincasino.fr" always_refuse
 local-zone: "fr-magius.fr" always_refuse
 local-zone: "fr-maincare-solutions.fr" always_refuse
 local-zone: "fr-malina.fr" always_refuse
@@ -160555,6 +160581,7 @@ local-zone: "handsmothersuffer.biz" always_refuse
 local-zone: "handsmyselfslearn.biz" always_refuse
 local-zone: "handsnowanivun.tk" always_refuse
 local-zone: "handsnowconriris.ga" always_refuse
+local-zone: "handsoapstore.com" always_refuse
 local-zone: "handsoconkingroc.ga" always_refuse
 local-zone: "handsoftcalricyra.cf" always_refuse
 local-zone: "handsortcountdeckchi.ml" always_refuse
@@ -213105,6 +213132,7 @@ local-zone: "loewe-vom-sauerland.de" always_refuse
 local-zone: "loewe.co.at" always_refuse
 local-zone: "loewedeutschland.de" always_refuse
 local-zone: "loewefr.fr" always_refuse
+local-zone: "loewefrance.fr" always_refuse
 local-zone: "loeweparis.fr" always_refuse
 local-zone: "loewereplica.re" always_refuse
 local-zone: "lof.my.id" always_refuse
@@ -224307,6 +224335,7 @@ local-zone: "melat-bnm.xyz" always_refuse
 local-zone: "melbcosmupeplubus.ml" always_refuse
 local-zone: "melbeololice.gq" always_refuse
 local-zone: "melbet-casino.fr" always_refuse
+local-zone: "melbet-online.fr" always_refuse
 local-zone: "melbet.cd" always_refuse
 local-zone: "melbetcasino.fr" always_refuse
 local-zone: "melbets.fr" always_refuse
@@ -236322,7 +236351,6 @@ local-zone: "myh984321.com" always_refuse
 local-zone: "myh984543.com" always_refuse
 local-zone: "myh999000.com" always_refuse
 local-zone: "myhaikou.cn" always_refuse
-local-zone: "myhanna.de" always_refuse
 local-zone: "myharciarawsndol.tk" always_refuse
 local-zone: "myhbc.com" always_refuse
 local-zone: "myhbyz.cyou" always_refuse
@@ -255108,6 +255136,7 @@ local-zone: "only-sexy-girls.com" always_refuse
 local-zone: "only-shoes.fr" always_refuse
 local-zone: "only-spin.fr" always_refuse
 local-zone: "only-spins-casino-fr.fr" always_refuse
+local-zone: "only-spins-fr.fr" always_refuse
 local-zone: "only-spinss.fr" always_refuse
 local-zone: "only2leaked.co" always_refuse
 local-zone: "only4leaked.co" always_refuse
@@ -255178,6 +255207,7 @@ local-zone: "onlyspin1-fr.fr" always_refuse
 local-zone: "onlyspin1.fr" always_refuse
 local-zone: "onlyspincasino.fr" always_refuse
 local-zone: "onlyspins-casino-fr.fr" always_refuse
+local-zone: "onlyspins-casino.fr" always_refuse
 local-zone: "onlyspins-casinos.fr" always_refuse
 local-zone: "onlyspins-en-ligne.fr" always_refuse
 local-zone: "onlyspins-enligne.fr" always_refuse
@@ -270684,6 +270714,10 @@ local-zone: "plavpersumomili.tk" always_refuse
 local-zone: "plaxesmacano.ga" always_refuse
 local-zone: "play-amo-casino.fr" always_refuse
 local-zone: "play-amocasino.fr" always_refuse
+local-zone: "play-arlequin.fr" always_refuse
+local-zone: "play-betify.fr" always_refuse
+local-zone: "play-cashed.fr" always_refuse
+local-zone: "play-casinia.fr" always_refuse
 local-zone: "play-corgibet.fr" always_refuse
 local-zone: "play-fina.fr" always_refuse
 local-zone: "play-fivezerosix-online.com" always_refuse
@@ -270697,6 +270731,7 @@ local-zone: "play-jonnys-fr.fr" always_refuse
 local-zone: "play-magneticslots.fr" always_refuse
 local-zone: "play-one-prime.fr" always_refuse
 local-zone: "play-pods.com" always_refuse
+local-zone: "play-posido.fr" always_refuse
 local-zone: "play-prime.fr" always_refuse
 local-zone: "play-regal-france.fr" always_refuse
 local-zone: "play-regalcasino.fr" always_refuse
@@ -271154,6 +271189,7 @@ local-zone: "plinko-bonus.fr" always_refuse
 local-zone: "plinko-bonuscasino.fr" always_refuse
 local-zone: "plinko-casinoenligne.fr" always_refuse
 local-zone: "plinko-demo.fr" always_refuse
+local-zone: "plinko-game-fr.fr" always_refuse
 local-zone: "plinko-jeuxenligne.fr" always_refuse
 local-zone: "plinko-prediction.fr" always_refuse
 local-zone: "plinkobonus.fr" always_refuse
@@ -306411,6 +306447,7 @@ local-zone: "sanctuary-sage-versatile.nl" always_refuse
 local-zone: "sanctusquithicriduck.tk" always_refuse
 local-zone: "sancvenlisoli.cf" always_refuse
 local-zone: "sandager-sandager.dk" always_refuse
+local-zone: "sandales-enfant.fr" always_refuse
 local-zone: "sandales-outlet.fr" always_refuse
 local-zone: "sandalesaltwater.fr" always_refuse
 local-zone: "sandalesetrobes.fr" always_refuse
@@ -328652,6 +328689,7 @@ local-zone: "stufwenlemasrted.gq" always_refuse
 local-zone: "stugdunnistcomte.tk" always_refuse
 local-zone: "stugexderneubest.cf" always_refuse
 local-zone: "stugqd.tokyo" always_refuse
+local-zone: "stuhleangebote.com" always_refuse
 local-zone: "stuhleshop.com" always_refuse
 local-zone: "stuhlgaeng.de" always_refuse
 local-zone: "stuhrlingfrance.fr" always_refuse
@@ -339009,8 +339047,12 @@ local-zone: "temthinimasa.tk" always_refuse
 local-zone: "temticarhoafulrei.tk" always_refuse
 local-zone: "temticentloc.gq" always_refuse
 local-zone: "temtifootkellstig.cf" always_refuse
+local-zone: "temu-aide.fr" always_refuse
+local-zone: "temu-help.fr" always_refuse
 local-zone: "temu-nouvelle.fr" always_refuse
+local-zone: "temu-partenariat.fr" always_refuse
 local-zone: "temu-seller.fr" always_refuse
+local-zone: "temu-vendeurs.fr" always_refuse
 local-zone: "temu.pm" always_refuse
 local-zone: "temu.re" always_refuse
 local-zone: "temu.tf" always_refuse
@@ -350404,6 +350446,7 @@ local-zone: "toyresivebnie.tk" always_refuse
 local-zone: "toyropubdi.gq" always_refuse
 local-zone: "toyrpi.rest" always_refuse
 local-zone: "toyrube.com" always_refuse
+local-zone: "toyrush.fr" always_refuse
 local-zone: "toys007.com" always_refuse
 local-zone: "toysahoy.com" always_refuse
 local-zone: "toysale.xyz" always_refuse
@@ -353281,6 +353324,7 @@ local-zone: "trivellazioniitalia.it" always_refuse
 local-zone: "trivellicelli.cf" always_refuse
 local-zone: "trivfulforthquawimblect.tk" always_refuse
 local-zone: "trivgo.co.uk" always_refuse
+local-zone: "trivio-handel.de" always_refuse
 local-zone: "trivnetelewan.tk" always_refuse
 local-zone: "trivpakerpprecun.cf" always_refuse
 local-zone: "trivraderblenrai.tk" always_refuse
@@ -381899,6 +381943,7 @@ local-zone: "werkzeuge-maschinen.com" always_refuse
 local-zone: "werkzeugebillig.com" always_refuse
 local-zone: "werkzeugefurprofis.com" always_refuse
 local-zone: "werkzeugeholz.de" always_refuse
+local-zone: "werkzeugerasenmaher.de" always_refuse
 local-zone: "werkzeugheld24.de" always_refuse
 local-zone: "werkzeugkammer.com" always_refuse
 local-zone: "werkzeugland.com" always_refuse
