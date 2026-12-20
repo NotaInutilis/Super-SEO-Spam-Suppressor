@@ -2759,7 +2759,6 @@ local-zone: "1-2-3-webportal.de" always_refuse
 local-zone: "1-class-sexshop.dk" always_refuse
 local-zone: "1-coolzino.fr" always_refuse
 local-zone: "1-jj.xyz" always_refuse
-local-zone: "1-rx-shop.com" always_refuse
 local-zone: "1-speaking.com" always_refuse
 local-zone: "1-win.fr" always_refuse
 local-zone: "1-wins.fr" always_refuse
@@ -38054,7 +38053,6 @@ local-zone: "allsprang.com" always_refuse
 local-zone: "allstarcasino.fr" always_refuse
 local-zone: "allstarparis.fr" always_refuse
 local-zone: "allstarslots.fr" always_refuse
-local-zone: "allstickers.org" always_refuse
 local-zone: "allsttae.com" always_refuse
 local-zone: "allstudentagencys.bar" always_refuse
 local-zone: "alltagsbeauty.de" always_refuse
@@ -54365,6 +54363,7 @@ local-zone: "bbppwup.tokyo" always_refuse
 local-zone: "bbpt00.cyou" always_refuse
 local-zone: "bbpx.fr" always_refuse
 local-zone: "bbpxhn.rest" always_refuse
+local-zone: "bbqaccessoriessale.com" always_refuse
 local-zone: "bbqbros.com" always_refuse
 local-zone: "bbqdgu.tokyo" always_refuse
 local-zone: "bbqforsale.com" always_refuse
@@ -54836,6 +54835,7 @@ local-zone: "beamed.xyz" always_refuse
 local-zone: "beamedloo.com" always_refuse
 local-zone: "beamer-heimkino.buzz" always_refuse
 local-zone: "beamer74concate.network" always_refuse
+local-zone: "beamg.de" always_refuse
 local-zone: "beanafelpetgger.cf" always_refuse
 local-zone: "beanchefscircdab.tk" always_refuse
 local-zone: "beancperchaphebo.ga" always_refuse
@@ -84879,6 +84879,7 @@ local-zone: "claimdice.site" always_refuse
 local-zone: "claimmandayhome.biz" always_refuse
 local-zone: "claims-earnifi.com" always_refuse
 local-zone: "claimscandlingrussian.com" always_refuse
+local-zone: "claimshub.xyz" always_refuse
 local-zone: "claimworld.pages.dev" always_refuse
 local-zone: "claimyour-prizebox.life" always_refuse
 local-zone: "claimyour-prizebox1.life" always_refuse
@@ -102993,6 +102994,7 @@ local-zone: "dekokrea.dk" always_refuse
 local-zone: "dekonta.info" always_refuse
 local-zone: "dekoptheobhimeas.tk" always_refuse
 local-zone: "dekorabatt.com" always_refuse
+local-zone: "dekoration-store.com" always_refuse
 local-zone: "dekorations-o-grod.de" always_refuse
 local-zone: "dekorationsmeister.com" always_refuse
 local-zone: "dekorawimbrup.tk" always_refuse
@@ -115139,6 +115141,7 @@ local-zone: "dwqzvj.bar" always_refuse
 local-zone: "dwrdvi.tokyo" always_refuse
 local-zone: "dwrjrm.tokyo" always_refuse
 local-zone: "dwroay.tokyo" always_refuse
+local-zone: "dws-international.com" always_refuse
 local-zone: "dws4hu.cyou" always_refuse
 local-zone: "dwsbpt.cyou" always_refuse
 local-zone: "dwsbyo.tokyo" always_refuse
@@ -128013,6 +128016,7 @@ local-zone: "euw0mhc.work" always_refuse
 local-zone: "euwb2n.cyou" always_refuse
 local-zone: "euwgia.tokyo" always_refuse
 local-zone: "euwgkrb.tokyo" always_refuse
+local-zone: "euwiki.it" always_refuse
 local-zone: "euwrzl.bar" always_refuse
 local-zone: "euxpyn.tokyo" always_refuse
 local-zone: "euxrfe.rest" always_refuse
@@ -134286,6 +134290,7 @@ local-zone: "fewlotproblemavoid.rest" always_refuse
 local-zone: "fewo-alteschmiede.de" always_refuse
 local-zone: "fewo-fiedler.de" always_refuse
 local-zone: "fewo-kuss.de" always_refuse
+local-zone: "fewolio.de" always_refuse
 local-zone: "fewpartsseemsscientist.biz" always_refuse
 local-zone: "fewpefectlanlo.ml" always_refuse
 local-zone: "fewqu1y.cyou" always_refuse
@@ -135721,6 +135726,7 @@ local-zone: "finesbiglifeevens.biz" always_refuse
 local-zone: "finesphikedi.tk" always_refuse
 local-zone: "finessa.icu" always_refuse
 local-zone: "finesthingsproblem.bar" always_refuse
+local-zone: "finestrainformativa.com" always_refuse
 local-zone: "finestwood.ee" always_refuse
 local-zone: "finesubmission.com" always_refuse
 local-zone: "finetechnology.xyz" always_refuse
@@ -137163,6 +137169,7 @@ local-zone: "fletetidbargerb.ga" always_refuse
 local-zone: "fletjumniecalsi.cf" always_refuse
 local-zone: "fletomexddoubif.ga" always_refuse
 local-zone: "fleurdeselgourmet.com" always_refuse
+local-zone: "fleurops.com" always_refuse
 local-zone: "flevide.xyz" always_refuse
 local-zone: "flewthankpatronize.com" always_refuse
 local-zone: "flex-sprog.dk" always_refuse
@@ -138435,6 +138442,7 @@ local-zone: "foldedsituation.com" always_refuse
 local-zone: "foldfelame.ga" always_refuse
 local-zone: "foldhoodbedepdi.tk" always_refuse
 local-zone: "foldilithatly.ml" always_refuse
+local-zone: "foldingboxesstore.com" always_refuse
 local-zone: "foldmearateko.gq" always_refuse
 local-zone: "foldnitsarsval.tk" always_refuse
 local-zone: "foldpeacefully.com" always_refuse
@@ -148490,6 +148498,7 @@ local-zone: "german-soundbox.com" always_refuse
 local-zone: "germandepartmentstore.com" always_refuse
 local-zone: "germanedomain.xyz" always_refuse
 local-zone: "germania-schlutup.de" always_refuse
+local-zone: "germaniatool.com" always_refuse
 local-zone: "germanlightartistry.com" always_refuse
 local-zone: "germanmanufaktur.de" always_refuse
 local-zone: "germanpathetic.com" always_refuse
@@ -155640,7 +155649,6 @@ local-zone: "greencusscrepterxing.cf" always_refuse
 local-zone: "greendancessso.cf" always_refuse
 local-zone: "greendata-dns2cepqbar.biz" always_refuse
 local-zone: "greendata-dns4wb5p2f2.biz" always_refuse
-local-zone: "greendax.com" always_refuse
 local-zone: "greendenbripetba.tk" always_refuse
 local-zone: "greendisloconsvaca.gq" always_refuse
 local-zone: "greendoorfbavermalug.tk" always_refuse
@@ -165231,7 +165239,6 @@ local-zone: "heizungfachhandel.com" always_refuse
 local-zone: "heizungonlineshop.com" always_refuse
 local-zone: "heizungs-solar-webshop.de" always_refuse
 local-zone: "heizungselement.com" always_refuse
-local-zone: "heizungsinsel.de" always_refuse
 local-zone: "heizungsolar.com" always_refuse
 local-zone: "heizungstechnik-online.de" always_refuse
 local-zone: "heizungstechworld.com" always_refuse
@@ -179533,6 +179540,7 @@ local-zone: "infoscolis-probleme.fr" always_refuse
 local-zone: "infoscontravention.fr" always_refuse
 local-zone: "infoscritairfactu.fr" always_refuse
 local-zone: "infoscritcommande.fr" always_refuse
+local-zone: "infoscrypto.com" always_refuse
 local-zone: "infosdupays.fr" always_refuse
 local-zone: "infosecu-ameli.fr" always_refuse
 local-zone: "infosecu-macarte.fr" always_refuse
@@ -193560,6 +193568,7 @@ local-zone: "karesmeusnowovfo.gq" always_refuse
 local-zone: "karesrepasea.tk" always_refuse
 local-zone: "karfifurquedira.tk" always_refuse
 local-zone: "karfudddohunt.tk" always_refuse
+local-zone: "karger-agentur.de" always_refuse
 local-zone: "karhuchaussures.fr" always_refuse
 local-zone: "karhufranceshop.fr" always_refuse
 local-zone: "karhuparis.fr" always_refuse
@@ -202480,6 +202489,7 @@ local-zone: "lamplotemarlimen.tk" always_refuse
 local-zone: "lampmastdeheadmoiwei.tk" always_refuse
 local-zone: "lampsalnuchati.gq" always_refuse
 local-zone: "lampshadefinance.com" always_refuse
+local-zone: "lampslightsshop.com" always_refuse
 local-zone: "lamptekornickjahr.ga" always_refuse
 local-zone: "lamptelotosanfbang.cf" always_refuse
 local-zone: "lampthimbledrew.com" always_refuse
@@ -203437,6 +203447,7 @@ local-zone: "lasportivafemme.fr" always_refuse
 local-zone: "lasportivaoutdoor.com" always_refuse
 local-zone: "lasportivaoutlet.de" always_refuse
 local-zone: "lasportivaoutlet.fr" always_refuse
+local-zone: "lasportivas.at" always_refuse
 local-zone: "lasportivaschuhe.at" always_refuse
 local-zone: "lasportivaworld.com" always_refuse
 local-zone: "lasposte.fr" always_refuse
@@ -212248,7 +212259,6 @@ local-zone: "llowcowri.gq" always_refuse
 local-zone: "llowinpucgiussolly.gq" always_refuse
 local-zone: "llowrocktiglausudy.tk" always_refuse
 local-zone: "llowtorklirexop.tk" always_refuse
-local-zone: "lloyd.co.at" always_refuse
 local-zone: "lloydfrance.fr" always_refuse
 local-zone: "lloydschuhesale.de" always_refuse
 local-zone: "llpp3q3.shop" always_refuse
@@ -236066,7 +236076,6 @@ local-zone: "mycpanel.pw" always_refuse
 local-zone: "mycraft.xyz" always_refuse
 local-zone: "mycredit-cetelem.fr" always_refuse
 local-zone: "mycreditdunord.fr" always_refuse
-local-zone: "mycrypto24.com" always_refuse
 local-zone: "mycryptocurrency.biz" always_refuse
 local-zone: "mycugufukozy.cf" always_refuse
 local-zone: "mycul.my.id" always_refuse
@@ -242305,6 +242314,7 @@ local-zone: "neutreebolouted.tk" always_refuse
 local-zone: "neutremimvor.ml" always_refuse
 local-zone: "neutridrohinchio.ml" always_refuse
 local-zone: "neutrino-energy-coin.com" always_refuse
+local-zone: "neutrino-energy.com" always_refuse
 local-zone: "neutrolaschutisimb.cf" always_refuse
 local-zone: "neutrucmunchmardist.tk" always_refuse
 local-zone: "neuvancoy.tk" always_refuse
@@ -252441,6 +252451,7 @@ local-zone: "official-lancaster.fr" always_refuse
 local-zone: "officialadresim.biz" always_refuse
 local-zone: "officialdtspharmacy.shop" always_refuse
 local-zone: "officialeventss.buzz" always_refuse
+local-zone: "officialfixdessertchocolatier.com" always_refuse
 local-zone: "officialhimself.de" always_refuse
 local-zone: "officialiqtests.com" always_refuse
 local-zone: "officialkmspico.com" always_refuse
@@ -276735,7 +276746,6 @@ local-zone: "prinoroubmaypul.cf" always_refuse
 local-zone: "prinotir.gq" always_refuse
 local-zone: "prinranpybirchpar.ml" always_refuse
 local-zone: "prinrespisigciagal.cf" always_refuse
-local-zone: "prinsale.com" always_refuse
 local-zone: "prinsekemondphyweeb.tk" always_refuse
 local-zone: "prinsellwilsvilu.gq" always_refuse
 local-zone: "prinsiharnbudru.cf" always_refuse
@@ -288541,6 +288551,7 @@ local-zone: "radswadzacuma.gq" always_refuse
 local-zone: "radteiledeal.com" always_refuse
 local-zone: "radteilewahl.com" always_refuse
 local-zone: "radthqk.bar" always_refuse
+local-zone: "radtrikotoutlet.de" always_refuse
 local-zone: "radtrikottourdefrance.de" always_refuse
 local-zone: "radumadmotabta.ga" always_refuse
 local-zone: "raduncoten.tk" always_refuse
@@ -311774,6 +311785,7 @@ local-zone: "sepireggendve.gq" always_refuse
 local-zone: "sepivenvipass.ga" always_refuse
 local-zone: "sepiyt.tokyo" always_refuse
 local-zone: "sepjacourca.tk" always_refuse
+local-zone: "sepkicks.com" always_refuse
 local-zone: "seplingvercachandthest.tk" always_refuse
 local-zone: "seplisfawntor.info" always_refuse
 local-zone: "sepoceworhtira.ga" always_refuse
@@ -317628,6 +317640,7 @@ local-zone: "skechersfr.fr" always_refuse
 local-zone: "skechersfrance.fr" always_refuse
 local-zone: "skechersfranceparis.fr" always_refuse
 local-zone: "skechersoutletfrance.fr" always_refuse
+local-zone: "skechersschuhe.at" always_refuse
 local-zone: "skechersshoeshop.xyz" always_refuse
 local-zone: "skecherstoresbest.de" always_refuse
 local-zone: "skecptic.gq" always_refuse
@@ -318147,6 +318160,7 @@ local-zone: "skywrecrifumicsi.ga" always_refuse
 local-zone: "skywuatwasynchcan.tk" always_refuse
 local-zone: "skyytrack.info" always_refuse
 local-zone: "skzye.cyou" always_refuse
+local-zone: "sl-handel.de" always_refuse
 local-zone: "sl-leasinggesmbh.at" always_refuse
 local-zone: "sl-vos-comptesallocataires-caf.fr" always_refuse
 local-zone: "sl16ww.cyou" always_refuse
@@ -338423,6 +338437,7 @@ local-zone: "teleconsult.xyz" always_refuse
 local-zone: "teleconsultation-medicale.fr" always_refuse
 local-zone: "telecounsel.xyz" always_refuse
 local-zone: "telecours.fr" always_refuse
+local-zone: "telectronichub.com" always_refuse
 local-zone: "teledamislia.cf" always_refuse
 local-zone: "teledo.xyz" always_refuse
 local-zone: "teleergam.cc" always_refuse
@@ -390927,6 +390942,7 @@ local-zone: "xcnonn.tokyo" always_refuse
 local-zone: "xco7h3s.cyou" always_refuse
 local-zone: "xco9e6.cyou" always_refuse
 local-zone: "xcodecheats.xyz" always_refuse
+local-zone: "xcoinbroker.com" always_refuse
 local-zone: "xcojrkjm.cyou" always_refuse
 local-zone: "xcom.mobi" always_refuse
 local-zone: "xcom9q.cyou" always_refuse
@@ -397654,6 +397670,7 @@ local-zone: "yeti-southafrica.co.za" always_refuse
 local-zone: "yeti-zino-casino.fr" always_refuse
 local-zone: "yeti-zino.fr" always_refuse
 local-zone: "yeti-zinocasino.fr" always_refuse
+local-zone: "yeti.com.de" always_refuse
 local-zone: "yetizino-casino.fr" always_refuse
 local-zone: "yetizino.fr" always_refuse
 local-zone: "yetizinocasino.fr" always_refuse
