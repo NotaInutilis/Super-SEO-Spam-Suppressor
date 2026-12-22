@@ -21700,6 +21700,7 @@ local-zone: "777casino-enligne.fr" always_refuse
 local-zone: "777casino-fr.fr" always_refuse
 local-zone: "777casino-france.fr" always_refuse
 local-zone: "777casino1.fr" always_refuse
+local-zone: "777casinofr.fr" always_refuse
 local-zone: "777casinofrance.fr" always_refuse
 local-zone: "777dmo.shop" always_refuse
 local-zone: "777enterprise.buzz" always_refuse
@@ -32117,6 +32118,7 @@ local-zone: "achatgroupesante.fr" always_refuse
 local-zone: "achatlbc-confirmation.fr" always_refuse
 local-zone: "achatleboncoin-secure.fr" always_refuse
 local-zone: "achatleboncoin.fr" always_refuse
+local-zone: "achatpeptides.fr" always_refuse
 local-zone: "achatpermifrancais.fr" always_refuse
 local-zone: "achatpermisfrancais.fr" always_refuse
 local-zone: "achats-fnac.fr" always_refuse
@@ -32181,6 +32183,7 @@ local-zone: "acheter-ventolin.fr" always_refuse
 local-zone: "acheter-viagra.fr" always_refuse
 local-zone: "acheterachat.fr" always_refuse
 local-zone: "acheterdelacocaneenligneenfrance.fr" always_refuse
+local-zone: "acheterdespeptides.fr" always_refuse
 local-zone: "acheterdubitcoin.com" always_refuse
 local-zone: "acheterfauxbillet.fr" always_refuse
 local-zone: "acheteriptv.fr" always_refuse
@@ -54113,7 +54116,6 @@ local-zone: "bawpalosbestblissand.cf" always_refuse
 local-zone: "bawvoyflorunda.ga" always_refuse
 local-zone: "bawyif.rest" always_refuse
 local-zone: "bawynssiran.tk" always_refuse
-local-zone: "bawz.store" always_refuse
 local-zone: "baxdpy.tokyo" always_refuse
 local-zone: "baxdw7.cyou" always_refuse
 local-zone: "baxkerq.tokyo" always_refuse
@@ -57979,6 +57981,7 @@ local-zone: "betscarab-france.fr" always_refuse
 local-zone: "betscarab1.fr" always_refuse
 local-zone: "betscarab2.fr" always_refuse
 local-zone: "betscarabcasino.fr" always_refuse
+local-zone: "betscarabfr.fr" always_refuse
 local-zone: "betsclic.fr" always_refuse
 local-zone: "betscore-fr.fr" always_refuse
 local-zone: "betscorecasino.fr" always_refuse
@@ -59858,6 +59861,7 @@ local-zone: "bilttoucely.cf" always_refuse
 local-zone: "biltuvokasi.ga" always_refuse
 local-zone: "biltzbet.fr" always_refuse
 local-zone: "bilucky-fr.fr" always_refuse
+local-zone: "biluckycasino.fr" always_refuse
 local-zone: "bilymak.cz" always_refuse
 local-zone: "bilyonerbahis.xyz" always_refuse
 local-zone: "bilzeidymensoft.tk" always_refuse
@@ -74500,6 +74504,8 @@ local-zone: "casino-elysees-club.fr" always_refuse
 local-zone: "casino-en-ligne-argen-treel.fr" always_refuse
 local-zone: "casino-en-ligne-betify.fr" always_refuse
 local-zone: "casino-en-ligne-paysafecard.fr" always_refuse
+local-zone: "casino-en-ligne-sans-kyc-fr.fr" always_refuse
+local-zone: "casino-en-ligne-sans-kyc.fr" always_refuse
 local-zone: "casino-en-ligne-sans-verification.fr" always_refuse
 local-zone: "casino-en-lignes-france.fr" always_refuse
 local-zone: "casino-enligne-argentreel.fr" always_refuse
@@ -74622,6 +74628,7 @@ local-zone: "casino-prive-version-mobile.fr" always_refuse
 local-zone: "casino-prive-web-fr.fr" always_refuse
 local-zone: "casino-ragnaro.fr" always_refuse
 local-zone: "casino-repere.fr" always_refuse
+local-zone: "casino-retrait-instantane-fr.fr" always_refuse
 local-zone: "casino-reveryplay.fr" always_refuse
 local-zone: "casino-revolut.fr" always_refuse
 local-zone: "casino-rizz.fr" always_refuse
@@ -85258,6 +85265,7 @@ local-zone: "claudelog.com" always_refuse
 local-zone: "claudiozambellieventi.it" always_refuse
 local-zone: "clausewaterproofgroom.com" always_refuse
 local-zone: "clausrothe.de" always_refuse
+local-zone: "clauthz-store.fr" always_refuse
 local-zone: "clavalecmiscoi.ml" always_refuse
 local-zone: "clavanawacrog.gq" always_refuse
 local-zone: "clavaratmesto.tk" always_refuse
@@ -117233,6 +117241,7 @@ local-zone: "ebikescooterfix.com" always_refuse
 local-zone: "ebiketeilekauf.com" always_refuse
 local-zone: "ebiketeileverkaufe.com" always_refuse
 local-zone: "ebikeyun.com" always_refuse
+local-zone: "ebikezubehoer.com" always_refuse
 local-zone: "ebikpoy.work" always_refuse
 local-zone: "ebinniroth.tk" always_refuse
 local-zone: "ebiramsiri.cf" always_refuse
@@ -136336,6 +136345,7 @@ local-zone: "fiulokapornmo.tk" always_refuse
 local-zone: "fiunicubaththea.tk" always_refuse
 local-zone: "fiunqzz.work" always_refuse
 local-zone: "fiuqwsb.tokyo" always_refuse
+local-zone: "fiv-ants.fr" always_refuse
 local-zone: "fivarsim.my.id" always_refuse
 local-zone: "five-media011.com" always_refuse
 local-zone: "five.support" always_refuse
@@ -140313,6 +140323,7 @@ local-zone: "fr-calcuso.fr" always_refuse
 local-zone: "fr-carrefour.fr" always_refuse
 local-zone: "fr-cartevitale-ameli.fr" always_refuse
 local-zone: "fr-casea.fr" always_refuse
+local-zone: "fr-casino-retrait-instantane.fr" always_refuse
 local-zone: "fr-casino770.fr" always_refuse
 local-zone: "fr-casinoclassic.fr" always_refuse
 local-zone: "fr-casinolab.fr" always_refuse
@@ -148166,7 +148177,6 @@ local-zone: "genussfein.com" always_refuse
 local-zone: "genussfrei.com" always_refuse
 local-zone: "genusskeller.com" always_refuse
 local-zone: "genussmitherz.eu" always_refuse
-local-zone: "genusstropf.com" always_refuse
 local-zone: "genvarer.dk" always_refuse
 local-zone: "genvipostwita.ml" always_refuse
 local-zone: "genwatchviddeningle.ml" always_refuse
@@ -152588,6 +152598,7 @@ local-zone: "goalonazachapo.cf" always_refuse
 local-zone: "goalprogramsmusic.rest" always_refuse
 local-zone: "goalsdeadleasts.bar" always_refuse
 local-zone: "goalshaven.com" always_refuse
+local-zone: "goalstorm-fr.fr" always_refuse
 local-zone: "goamafunctroncarllee.tk" always_refuse
 local-zone: "goancacortbegin.gq" always_refuse
 local-zone: "goanesscawadesc.ml" always_refuse
@@ -169880,6 +169891,7 @@ local-zone: "hotvoyeurbabes.com" always_refuse
 local-zone: "hotvpi.bar" always_refuse
 local-zone: "hotvpi.rest" always_refuse
 local-zone: "hotwheels-france.fr" always_refuse
+local-zone: "hotwheelsfr.fr" always_refuse
 local-zone: "hotwine.net" always_refuse
 local-zone: "hotwwomen.com" always_refuse
 local-zone: "hotx9bus.com" always_refuse
@@ -205210,6 +205222,7 @@ local-zone: "leboncoin-assistances.fr" always_refuse
 local-zone: "leboncoin-certif.fr" always_refuse
 local-zone: "leboncoin-client.fr" always_refuse
 local-zone: "leboncoin-coin.fr" always_refuse
+local-zone: "leboncoin-confirmation-du-rendez-vous.fr" always_refuse
 local-zone: "leboncoin-confirmation-rendez-vous-securise.fr" always_refuse
 local-zone: "leboncoin-emploi.fr" always_refuse
 local-zone: "leboncoin-fr-telephones-iphone-8762453.fr" always_refuse
@@ -205432,6 +205445,7 @@ local-zone: "lecocyncagapar.tk" always_refuse
 local-zone: "lecodotkandke.ml" always_refuse
 local-zone: "lecoinbirken.fr" always_refuse
 local-zone: "lecoinbon.fr" always_refuse
+local-zone: "lecoinfraicheur.com" always_refuse
 local-zone: "lecoinmaillot.fr" always_refuse
 local-zone: "lecoinoutlet.fr" always_refuse
 local-zone: "lecoinsneakers.fr" always_refuse
@@ -223814,6 +223828,7 @@ local-zone: "medikamente-rezeptfrei.com" always_refuse
 local-zone: "mediknews.pw" always_refuse
 local-zone: "medikusnn.ru" always_refuse
 local-zone: "medilink.xyz" always_refuse
+local-zone: "medimaxstore.de" always_refuse
 local-zone: "medimocraftic.ee" always_refuse
 local-zone: "medineyilmaz.de" always_refuse
 local-zone: "medinfo.pw" always_refuse
@@ -224211,6 +224226,7 @@ local-zone: "meilleuraspirateur.fr" always_refuse
 local-zone: "meilleurcasinoenligne.info" always_refuse
 local-zone: "meilleuresactus.fr" always_refuse
 local-zone: "meilleurs.games" always_refuse
+local-zone: "meilleurscasinofrancais.fr" always_refuse
 local-zone: "meilleurtaux.com" always_refuse
 local-zone: "meilleurtest.fr" always_refuse
 local-zone: "meiloradiscoipo.ml" always_refuse
@@ -252528,6 +252544,7 @@ local-zone: "offre-hasbro-auchan.fr" always_refuse
 local-zone: "offre-leboncoin-caravaning-1585375683.fr" always_refuse
 local-zone: "offre-leboncoin.fr" always_refuse
 local-zone: "offre-premium-prime.fr" always_refuse
+local-zone: "offre-snapchat-plus.fr" always_refuse
 local-zone: "offrekarcher.fr" always_refuse
 local-zone: "offrelg.fr" always_refuse
 local-zone: "offres-annonces-954741254896579.fr" always_refuse
@@ -261846,6 +261863,7 @@ local-zone: "paiementsecurise-leboncoin.fr" always_refuse
 local-zone: "paiementsecuriseleboncoin.fr" always_refuse
 local-zone: "paiementsecuriseleboncoin547.fr" always_refuse
 local-zone: "paiementsecuriseleboncoin548.fr" always_refuse
+local-zone: "paiementsecuriseleboncreneau.fr" always_refuse
 local-zone: "paiementsecuriser.fr" always_refuse
 local-zone: "paiementsecurises.fr" always_refuse
 local-zone: "paiementsecurleboncoin.fr" always_refuse
@@ -270769,6 +270787,7 @@ local-zone: "play-betify.fr" always_refuse
 local-zone: "play-cashed.fr" always_refuse
 local-zone: "play-casinia.fr" always_refuse
 local-zone: "play-corgibet.fr" always_refuse
+local-zone: "play-doh.fr" always_refuse
 local-zone: "play-fina.fr" always_refuse
 local-zone: "play-fivezerosix-online.com" always_refuse
 local-zone: "play-flix.fr" always_refuse
@@ -273592,6 +273611,7 @@ local-zone: "portailopposition-enligne.fr" always_refuse
 local-zone: "portailopposition.fr" always_refuse
 local-zone: "portailorange.fr" always_refuse
 local-zone: "portailpompiersparis.fr" always_refuse
+local-zone: "portailpostale.fr" always_refuse
 local-zone: "portailprivelcl.fr" always_refuse
 local-zone: "portailpublicdefacturation.fr" always_refuse
 local-zone: "portailpublicfacturation.fr" always_refuse
@@ -298082,7 +298102,6 @@ local-zone: "rignlw.bar" always_refuse
 local-zone: "rigocquiblood.gq" always_refuse
 local-zone: "rigoldrecchale.ga" always_refuse
 local-zone: "rigollinktremgus.gq" always_refuse
-local-zone: "rigox.de" always_refuse
 local-zone: "rigrotega.tk" always_refuse
 local-zone: "rigtuaberding.tk" always_refuse
 local-zone: "rigveda.net" always_refuse
@@ -319993,6 +320012,7 @@ local-zone: "snang.xyz" always_refuse
 local-zone: "snap-chat.fr" always_refuse
 local-zone: "snap-client-login.fr" always_refuse
 local-zone: "snap-insta.net" always_refuse
+local-zone: "snap-plus-offre.fr" always_refuse
 local-zone: "snap-securite.fr" always_refuse
 local-zone: "snap-sell.de" always_refuse
 local-zone: "snap-web.fr" always_refuse
@@ -360805,6 +360825,8 @@ local-zone: "unimidilak.cf" always_refuse
 local-zone: "unimkijciatadi.tk" always_refuse
 local-zone: "unimkitkuroo.tk" always_refuse
 local-zone: "unimlafitw.tk" always_refuse
+local-zone: "unimluck.fr" always_refuse
+local-zone: "unimluckofficielle.fr" always_refuse
 local-zone: "unimpresasalerno.it" always_refuse
 local-zone: "unimraka.tk" always_refuse
 local-zone: "unimticxaro.tk" always_refuse
@@ -368559,6 +368581,7 @@ local-zone: "verif-vinted.fr" always_refuse
 local-zone: "verifameli.fr" always_refuse
 local-zone: "verifbanque.fr" always_refuse
 local-zone: "verifboncoin.fr" always_refuse
+local-zone: "verifca3dgfip.fr" always_refuse
 local-zone: "verifcation-clients.fr" always_refuse
 local-zone: "verifcationclient.fr" always_refuse
 local-zone: "verifcationclients.fr" always_refuse
