@@ -49016,6 +49016,7 @@ neg {name=aurorastocks.com; types=domain;}
 neg {name=aurorastore.pro; types=domain;}
 neg {name=aurtuit.xyz; types=domain;}
 neg {name=aurudium.com; types=domain;}
+neg {name=aurum-foundation.com; types=domain;}
 neg {name=aurum.foundation; types=domain;}
 neg {name=aurumrock.ru; types=domain;}
 neg {name=aurvlerpie.pw; types=domain;}
@@ -51579,7 +51580,6 @@ neg {name=babysittinggates.com; types=domain;}
 neg {name=babysmoneyeyepeoples.bar; types=domain;}
 neg {name=babyspirit.fr; types=domain;}
 neg {name=babyssouthswait.biz; types=domain;}
-neg {name=babywarepromo.com; types=domain;}
 neg {name=babywearing.xyz; types=domain;}
 neg {name=bac-reunion.fr; types=domain;}
 neg {name=bacadullycom.tk; types=domain;}
@@ -57613,6 +57613,7 @@ neg {name=betify-casino-club-fr.fr; types=domain;}
 neg {name=betify-casino-club-france.fr; types=domain;}
 neg {name=betify-casino-connexion.fr; types=domain;}
 neg {name=betify-casino-en-ligne.fr; types=domain;}
+neg {name=betify-casino-fiable.fr; types=domain;}
 neg {name=betify-casino-fr.fr; types=domain;}
 neg {name=betify-casino-fra.fr; types=domain;}
 neg {name=betify-casino-france.fr; types=domain;}
@@ -57645,6 +57646,7 @@ neg {name=betify-casinofrance.fr; types=domain;}
 neg {name=betify-casinologin.fr; types=domain;}
 neg {name=betify-casinos.fr; types=domain;}
 neg {name=betify-casinos1.fr; types=domain;}
+neg {name=betify-connexion.fr; types=domain;}
 neg {name=betify-download-apk.fr; types=domain;}
 neg {name=betify-download.fr; types=domain;}
 neg {name=betify-en-ligne.fr; types=domain;}
@@ -57670,12 +57672,14 @@ neg {name=betify-officiel1.fr; types=domain;}
 neg {name=betify-officiel3.fr; types=domain;}
 neg {name=betify-online.fr; types=domain;}
 neg {name=betify-paris.fr; types=domain;}
+neg {name=betify-ph.fr; types=domain;}
 neg {name=betify-play.fr; types=domain;}
 neg {name=betify-pro.fr; types=domain;}
 neg {name=betify-promo.fr; types=domain;}
 neg {name=betify-review.fr; types=domain;}
 neg {name=betify-sh.fr; types=domain;}
 neg {name=betify-sign-in.fr; types=domain;}
+neg {name=betify-site-officiel.fr; types=domain;}
 neg {name=betify-site.fr; types=domain;}
 neg {name=betify-slots.fr; types=domain;}
 neg {name=betify-sport.fr; types=domain;}
@@ -57684,6 +57688,10 @@ neg {name=betify.xyz; types=domain;}
 neg {name=betify10.fr; types=domain;}
 neg {name=betify10sh.fr; types=domain;}
 neg {name=betify11.fr; types=domain;}
+neg {name=betify11sh.fr; types=domain;}
+neg {name=betify12.fr; types=domain;}
+neg {name=betify12sh.fr; types=domain;}
+neg {name=betify13sh.fr; types=domain;}
 neg {name=betify3.fr; types=domain;}
 neg {name=betify4.fr; types=domain;}
 neg {name=betify5sh.fr; types=domain;}
@@ -57713,9 +57721,11 @@ neg {name=betifycasino-jouer.fr; types=domain;}
 neg {name=betifycasino-official.fr; types=domain;}
 neg {name=betifycasino-officiel.fr; types=domain;}
 neg {name=betifycasino-online.fr; types=domain;}
+neg {name=betifycasino10.fr; types=domain;}
 neg {name=betifycasino11.fr; types=domain;}
 neg {name=betifycasino3.fr; types=domain;}
 neg {name=betifycasino4.fr; types=domain;}
+neg {name=betifycasinoconnexion.fr; types=domain;}
 neg {name=betifycasinofr.fr; types=domain;}
 neg {name=betifycasinofrance.fr; types=domain;}
 neg {name=betifycasinologin.fr; types=domain;}
@@ -57728,6 +57738,7 @@ neg {name=betifycasinos.fr; types=domain;}
 neg {name=betifycasinos1.fr; types=domain;}
 neg {name=betifyconnexion11.fr; types=domain;}
 neg {name=betifyconnexion12.fr; types=domain;}
+neg {name=betifyenligne.fr; types=domain;}
 neg {name=betifyfiable.fr; types=domain;}
 neg {name=betifyfr.fr; types=domain;}
 neg {name=betifyfrancecasino.fr; types=domain;}
@@ -57735,14 +57746,18 @@ neg {name=betifyfrcasino.fr; types=domain;}
 neg {name=betifygame.fr; types=domain;}
 neg {name=betifyjeu.fr; types=domain;}
 neg {name=betifyjeux.fr; types=domain;}
+neg {name=betifylegal.fr; types=domain;}
+neg {name=betifylive.fr; types=domain;}
 neg {name=betifylogin.fr; types=domain;}
 neg {name=betifyofficial.fr; types=domain;}
 neg {name=betifyonline.fr; types=domain;}
 neg {name=betifyparis.fr; types=domain;}
+neg {name=betifyparissportif.fr; types=domain;}
 neg {name=betifyreview.fr; types=domain;}
 neg {name=betifys-casino.fr; types=domain;}
 neg {name=betifys-french.fr; types=domain;}
 neg {name=betifysh.fr; types=domain;}
+neg {name=betifysiteofficiel.fr; types=domain;}
 neg {name=betigma-casino.fr; types=domain;}
 neg {name=betigmacasino.fr; types=domain;}
 neg {name=betika.live; types=domain;}
@@ -67341,7 +67356,6 @@ neg {name=brunanerin.gq; types=domain;}
 neg {name=brunanthimistcy.gq; types=domain;}
 neg {name=brunaraclaren.ml; types=domain;}
 neg {name=brunarice-tomiles.si; types=domain;}
-neg {name=brunateschuhewerksverkauf.de; types=domain;}
 neg {name=brunatmecoperdia.gq; types=domain;}
 neg {name=brunawormerveer.nl; types=domain;}
 neg {name=brunceecopuza.ga; types=domain;}
@@ -74966,6 +74980,7 @@ neg {name=casinolab-casinos.fr; types=domain;}
 neg {name=casinolab-en-ligne.fr; types=domain;}
 neg {name=casinolab-enligne.fr; types=domain;}
 neg {name=casinolab-france.fr; types=domain;}
+neg {name=casinolab-frances.fr; types=domain;}
 neg {name=casinolab-officiel.fr; types=domain;}
 neg {name=casinolab1.fr; types=domain;}
 neg {name=casinolabavis.fr; types=domain;}
@@ -75306,6 +75321,7 @@ neg {name=casinowilddice.fr; types=domain;}
 neg {name=casinowildrobin.fr; types=domain;}
 neg {name=casinowildsino.fr; types=domain;}
 neg {name=casinowildsultan.fr; types=domain;}
+neg {name=casinowildsultanfrance.fr; types=domain;}
 neg {name=casinowildzy.fr; types=domain;}
 neg {name=casinowinamax.fr; types=domain;}
 neg {name=casinowinaura.fr; types=domain;}
@@ -87707,6 +87723,7 @@ neg {name=coffrefortsecur.fr; types=domain;}
 neg {name=coffsimprevibooks.ga; types=domain;}
 neg {name=cofgt7.cyou; types=domain;}
 neg {name=cofgzx.tokyo; types=domain;}
+neg {name=cofidis-conso.fr; types=domain;}
 neg {name=cofidis-finances.fr; types=domain;}
 neg {name=cofidis-sa.fr; types=domain;}
 neg {name=cofidix.fr; types=domain;}
@@ -125021,7 +125038,6 @@ neg {name=erjezi.rest; types=domain;}
 neg {name=erjiinfo.com; types=domain;}
 neg {name=erjlte.tokyo; types=domain;}
 neg {name=erjoperedisc.tk; types=domain;}
-neg {name=erjteroerp.xyz; types=domain;}
 neg {name=erjzczg.cyou; types=domain;}
 neg {name=erka-woningontwerp.nl; types=domain;}
 neg {name=erkafd.tokyo; types=domain;}
@@ -135449,6 +135465,7 @@ neg {name=filttowwildsadesi.tk; types=domain;}
 neg {name=filtucomtergbenta.ml; types=domain;}
 neg {name=filtviminsbocom.ml; types=domain;}
 neg {name=filumenie.eu; types=domain;}
+neg {name=filumi-officiel.fr; types=domain;}
 neg {name=filurambnickber.ml; types=domain;}
 neg {name=filwestlourdabbprosduck.tk; types=domain;}
 neg {name=filzkunstwerkstatt.de; types=domain;}
@@ -135541,6 +135558,7 @@ neg {name=finances-gouv-dgfp-controle-tva.fr; types=domain;}
 neg {name=finances-gouv-info.fr; types=domain;}
 neg {name=finances-public.fr; types=domain;}
 neg {name=finances-publique.fr; types=domain;}
+neg {name=finances-publiques-sie.fr; types=domain;}
 neg {name=finances-verbalisations.fr; types=domain;}
 neg {name=financesgouv.fr; types=domain;}
 neg {name=financesgouvunity.fr; types=domain;}
@@ -181070,6 +181088,7 @@ neg {name=instantlyshrillblink.com; types=domain;}
 neg {name=instantns.info; types=domain;}
 neg {name=instantpaylibencaissement.fr; types=domain;}
 neg {name=instantpoolquote.site; types=domain;}
+neg {name=instantpot-france.fr; types=domain;}
 neg {name=instants-casino.fr; types=domain;}
 neg {name=instantscasino.fr; types=domain;}
 neg {name=instantshingle.com; types=domain;}
@@ -210585,6 +210604,7 @@ neg {name=linuxsecurity.com; types=domain;}
 neg {name=linuxstans.com; types=domain;}
 neg {name=linuxtechlab.com; types=domain;}
 neg {name=linuxteck.com; types=domain;}
+neg {name=linuxtoday.com; types=domain;}
 neg {name=linuxvox.com; types=domain;}
 neg {name=linvehavimi.tk; types=domain;}
 neg {name=linvesosumeltsur.tk; types=domain;}
@@ -211790,6 +211810,7 @@ neg {name=lizaro-french.fr; types=domain;}
 neg {name=lizaro-offical.fr; types=domain;}
 neg {name=lizaro-online-casino.fr; types=domain;}
 neg {name=lizaro-online-fr.fr; types=domain;}
+neg {name=lizaro-online.fr; types=domain;}
 neg {name=lizaro-play.fr; types=domain;}
 neg {name=lizaroapp.fr; types=domain;}
 neg {name=lizaroonline.fr; types=domain;}
@@ -212428,7 +212449,6 @@ neg {name=lmfbdz.cyou; types=domain;}
 neg {name=lmfhlm.tokyo; types=domain;}
 neg {name=lmfhyu.tokyo; types=domain;}
 neg {name=lmfjkou.tokyo; types=domain;}
-neg {name=lmfmotoculture.com; types=domain;}
 neg {name=lmfuxfc.work; types=domain;}
 neg {name=lmfwyb.bar; types=domain;}
 neg {name=lmfxhf.tokyo; types=domain;}
@@ -222116,7 +222136,6 @@ neg {name=massalian.space; types=domain;}
 neg {name=masscities.net; types=domain;}
 neg {name=masscumcatinaro.ml; types=domain;}
 neg {name=massdorelandiasymp.ga; types=domain;}
-neg {name=massen.shop; types=domain;}
 neg {name=masseovn-nord.dk; types=domain;}
 neg {name=masseriacaporosso.it; types=domain;}
 neg {name=masseriacucuruzza.it; types=domain;}
@@ -228032,6 +228051,7 @@ neg {name=ministeredeleducationnationale.fr; types=domain;}
 neg {name=ministeredesfinances.fr; types=domain;}
 neg {name=ministeredesfinancesparis.fr; types=domain;}
 neg {name=ministereinterieur.fr; types=domain;}
+neg {name=ministerepublic.fr; types=domain;}
 neg {name=ministerepublique.fr; types=domain;}
 neg {name=ministre-affaire-etrangere.fr; types=domain;}
 neg {name=ministre-justice.fr; types=domain;}
@@ -270878,6 +270898,7 @@ neg {name=playid.fr; types=domain;}
 neg {name=playidcasino.fr; types=domain;}
 neg {name=playingstrategy.site; types=domain;}
 neg {name=playingwithdickandjane.com; types=domain;}
+neg {name=playio-casino.fr; types=domain;}
 neg {name=playio-fr.fr; types=domain;}
 neg {name=playio4.fr; types=domain;}
 neg {name=playjonny-bet.fr; types=domain;}
@@ -272846,6 +272867,7 @@ neg {name=ponbuzzbo.gq; types=domain;}
 neg {name=poncacitlys.cf; types=domain;}
 neg {name=poncballnirotreapar.ga; types=domain;}
 neg {name=poncevibabbnocor.ga; types=domain;}
+neg {name=ponchos-homme.fr; types=domain;}
 neg {name=poncpeh.rest; types=domain;}
 neg {name=poncwattverquectur.tk; types=domain;}
 neg {name=pond-view.buzz; types=domain;}
@@ -273606,6 +273628,7 @@ neg {name=portailntfix-assistance.fr; types=domain;}
 neg {name=portailopposition-enligne.fr; types=domain;}
 neg {name=portailopposition.fr; types=domain;}
 neg {name=portailorange.fr; types=domain;}
+neg {name=portailoranglrar.fr; types=domain;}
 neg {name=portailpompiersparis.fr; types=domain;}
 neg {name=portailpostale.fr; types=domain;}
 neg {name=portailprivelcl.fr; types=domain;}
@@ -310709,6 +310732,7 @@ neg {name=seemingjoggingplough.com; types=domain;}
 neg {name=seemmo.re; types=domain;}
 neg {name=seemno.re; types=domain;}
 neg {name=seemo-re.re; types=domain;}
+neg {name=seemoe.re; types=domain;}
 neg {name=seemoo.re; types=domain;}
 neg {name=seemore-e.re; types=domain;}
 neg {name=seemoree.re; types=domain;}
@@ -355393,6 +355417,7 @@ neg {name=turbowins-france.fr; types=domain;}
 neg {name=turbowinsfr.fr; types=domain;}
 neg {name=turbowinsfrance.fr; types=domain;}
 neg {name=turbowinz-casino.fr; types=domain;}
+neg {name=turbowinz-casinos.fr; types=domain;}
 neg {name=turbowinz-fr.fr; types=domain;}
 neg {name=turbuitragavflatam.tk; types=domain;}
 neg {name=turbulentoriginal.com; types=domain;}
@@ -365670,6 +365695,7 @@ neg {name=vanspacher.fr; types=domain;}
 neg {name=vansperloupehu.tk; types=domain;}
 neg {name=vansphurenisqui.tk; types=domain;}
 neg {name=vanspot.fr; types=domain;}
+neg {name=vanss.de; types=domain;}
 neg {name=vanss.fr; types=domain;}
 neg {name=vanssfrance.fr; types=domain;}
 neg {name=vansshoesfrance.fr; types=domain;}
@@ -383608,6 +383634,7 @@ neg {name=wildhub-casino.fr; types=domain;}
 neg {name=wildhub-fr.fr; types=domain;}
 neg {name=wildhub1.fr; types=domain;}
 neg {name=wildhunters.it; types=domain;}
+neg {name=wildice.fr; types=domain;}
 neg {name=wildies-fr.fr; types=domain;}
 neg {name=wildiescasino.fr; types=domain;}
 neg {name=wildinventionpictures.com; types=domain;}
@@ -383724,6 +383751,7 @@ neg {name=wildzy-fr.fr; types=domain;}
 neg {name=wildzy-france.fr; types=domain;}
 neg {name=wildzycasino-fr.fr; types=domain;}
 neg {name=wildzycasino.fr; types=domain;}
+neg {name=wildzycasinoenligne.fr; types=domain;}
 neg {name=wildzyfr.fr; types=domain;}
 neg {name=wildzyofficiel.fr; types=domain;}
 neg {name=wilegl.bar; types=domain;}
