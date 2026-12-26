@@ -52389,7 +52389,6 @@ local-zone: "bakustw.es" always_refuse
 local-zone: "balachong.best" always_refuse
 local-zone: "balagneimoulte.tk" always_refuse
 local-zone: "balambra.fr" always_refuse
-local-zone: "balance-leben.at" always_refuse
 local-zone: "balancecentrum.eu" always_refuse
 local-zone: "balancedbodies.xyz" always_refuse
 local-zone: "balanceddefensesterile.com" always_refuse
@@ -56293,6 +56292,7 @@ local-zone: "berlin-brennstoffe.de" always_refuse
 local-zone: "berlin-faq.com" always_refuse
 local-zone: "berlin-heilpraktiker.eu" always_refuse
 local-zone: "berlin-kids-psychotherapy.de" always_refuse
+local-zone: "berlin-moda.de" always_refuse
 local-zone: "berlin60.com" always_refuse
 local-zone: "berlin61.com" always_refuse
 local-zone: "berlinale.fr" always_refuse
@@ -59094,7 +59094,6 @@ local-zone: "bierebapactu.cf" always_refuse
 local-zone: "bierebeduro.tk" always_refuse
 local-zone: "bieredelongchamp.fr" always_refuse
 local-zone: "bieressyppbasgantfah.gq" always_refuse
-local-zone: "biergarten-am-kuenettegraben.de" always_refuse
 local-zone: "bieria.xyz" always_refuse
 local-zone: "bieronandouitomi.tk" always_refuse
 local-zone: "bierothoburgsimp.gq" always_refuse
@@ -100405,7 +100404,6 @@ local-zone: "dankahusken-leveninbalans.eu" always_refuse
 local-zone: "dankdrizelkeljo.tk" always_refuse
 local-zone: "danke-fuer-nichts.de" always_refuse
 local-zone: "dankenonpcamarpie.gq" always_refuse
-local-zone: "dankers-containers.de" always_refuse
 local-zone: "dankgenestcalfsilk.tk" always_refuse
 local-zone: "danklirirencheckhans.ga" always_refuse
 local-zone: "dankness.best" always_refuse
@@ -150176,11 +150174,9 @@ local-zone: "giesaddtirepse.ml" always_refuse
 local-zone: "gieseba.gq" always_refuse
 local-zone: "giesernosigule.tk" always_refuse
 local-zone: "giesler-drogerie.com" always_refuse
-local-zone: "giesportaquitaine.com" always_refuse
 local-zone: "giesswein--schuhe.com" always_refuse
 local-zone: "giesswein-outdoor.de" always_refuse
 local-zone: "giesswein.com.de" always_refuse
-local-zone: "giesswein.ro" always_refuse
 local-zone: "giessweinca.com" always_refuse
 local-zone: "giessweins.es" always_refuse
 local-zone: "giessweins.it" always_refuse
@@ -168573,7 +168569,6 @@ local-zone: "hojogufisuff.ga" always_refuse
 local-zone: "hojoratamesta.tk" always_refuse
 local-zone: "hojzly.tokyo" always_refuse
 local-zone: "hojzvt.shop" always_refuse
-local-zone: "hoka--shoes.com" always_refuse
 local-zone: "hoka-canada.ca" always_refuse
 local-zone: "hoka-outlet.fr" always_refuse
 local-zone: "hoka-paris.fr" always_refuse
@@ -193042,6 +193037,7 @@ local-zone: "kaffeetime.de" always_refuse
 local-zone: "kaffeeuhlenbusch.de" always_refuse
 local-zone: "kaffeevollautomat-kaufen.com" always_refuse
 local-zone: "kaffeezentrale-de.com" always_refuse
+local-zone: "kaffegut.de" always_refuse
 local-zone: "kafischnaps.xyz" always_refuse
 local-zone: "kafjhgu.bar" always_refuse
 local-zone: "kafmoibisligurkent.tk" always_refuse
@@ -231534,6 +231530,7 @@ local-zone: "mondpeastcofabmai.tk" always_refuse
 local-zone: "mondrandsecen.gq" always_refuse
 local-zone: "mondrazidastfor.gq" always_refuse
 local-zone: "mondreteerremelsi.ga" always_refuse
+local-zone: "mondschiff.de" always_refuse
 local-zone: "mondticrapados.tk" always_refuse
 local-zone: "mondtogzamendmar.cf" always_refuse
 local-zone: "mondturthandseke.ml" always_refuse
@@ -278419,7 +278416,6 @@ local-zone: "prokatvabakane.ru" always_refuse
 local-zone: "prokazino.lt" always_refuse
 local-zone: "prokilacextal.gq" always_refuse
 local-zone: "prokilungosna.cf" always_refuse
-local-zone: "prokitchenwaresupply.com" always_refuse
 local-zone: "prokliport.cf" always_refuse
 local-zone: "prokobhotarel.tk" always_refuse
 local-zone: "prokocakexiv.ml" always_refuse
@@ -343143,7 +343139,6 @@ local-zone: "thewhyhouse.com" always_refuse
 local-zone: "thewinbeatz-fr.fr" always_refuse
 local-zone: "thewinbeatz.fr" always_refuse
 local-zone: "thewise.com" always_refuse
-local-zone: "thewituka.shop" always_refuse
 local-zone: "thewoodhouse.es" always_refuse
 local-zone: "thewoodspalercha.gq" always_refuse
 local-zone: "theword.xyz" always_refuse
@@ -349320,7 +349315,6 @@ local-zone: "tonibutse.cf" always_refuse
 local-zone: "tonickportatabsynch.ga" always_refuse
 local-zone: "tonies-de.com" always_refuse
 local-zone: "toniesrabattde.com" always_refuse
-local-zone: "toniesshop-de.com" always_refuse
 local-zone: "toniesspielzeug.com" always_refuse
 local-zone: "tonightnoteoften.bar" always_refuse
 local-zone: "tonightpotentstiffen.com" always_refuse
