@@ -44519,7 +44519,6 @@ local-zone: "aquarisonlineshop.de" always_refuse
 local-zone: "aquaristikteichstore.com" always_refuse
 local-zone: "aquariumfishsource.com" always_refuse
 local-zone: "aquariumzubehor24.com" always_refuse
-local-zone: "aquascapers-galerie.com" always_refuse
 local-zone: "aquaschuheshop.com" always_refuse
 local-zone: "aquataliaparis.fr" always_refuse
 local-zone: "aquawin-fr.fr" always_refuse
@@ -53666,7 +53665,6 @@ local-zone: "basdokingrep.tk" always_refuse
 local-zone: "basduffpowmenes.tk" always_refuse
 local-zone: "base-usps.top" always_refuse
 local-zone: "baseareascountry.biz" always_refuse
-local-zone: "baseballcapshop.de" always_refuse
 local-zone: "baseballes.com" always_refuse
 local-zone: "baseballindoorcorporal.com" always_refuse
 local-zone: "baseballoutlet.pl" always_refuse
@@ -54754,7 +54752,6 @@ local-zone: "bdxapd.tokyo" always_refuse
 local-zone: "bdxccyv.tokyo" always_refuse
 local-zone: "bdxdtd.rest" always_refuse
 local-zone: "bdxdwl.bar" always_refuse
-local-zone: "bdxkepem.shop" always_refuse
 local-zone: "bdxkhm.bar" always_refuse
 local-zone: "bdxude.cyou" always_refuse
 local-zone: "bdy1l.cyou" always_refuse
@@ -63131,6 +63128,7 @@ local-zone: "bmjxpx.tokyo" always_refuse
 local-zone: "bmk20e.shop" always_refuse
 local-zone: "bmkbqg.shop" always_refuse
 local-zone: "bmkhbf.tokyo" always_refuse
+local-zone: "bmkprofisolar-de.com" always_refuse
 local-zone: "bmksmjd.tokyo" always_refuse
 local-zone: "bmlhgb.tokyo" always_refuse
 local-zone: "bmlhtc.rest" always_refuse
@@ -92356,7 +92354,6 @@ local-zone: "coopfragole.it" always_refuse
 local-zone: "coopgloria.it" always_refuse
 local-zone: "coopgs.ga" always_refuse
 local-zone: "cooplalonja.com.ar" always_refuse
-local-zone: "cooponline.de" always_refuse
 local-zone: "cooprat.com" always_refuse
 local-zone: "coopturnpelporsla.ml" always_refuse
 local-zone: "coopvoli.it" always_refuse
@@ -100424,7 +100421,6 @@ local-zone: "danielcosenza.com" always_refuse
 local-zone: "danieleteti.it" always_refuse
 local-zone: "danielibanez.xyz" always_refuse
 local-zone: "danieliu.xyz" always_refuse
-local-zone: "danielius-rogovas.com" always_refuse
 local-zone: "danielnestor93.xyz" always_refuse
 local-zone: "danielohoulette.xyz" always_refuse
 local-zone: "danielovicci.com" always_refuse
@@ -118272,6 +118268,7 @@ local-zone: "edenredservice.fr" always_refuse
 local-zone: "edenredservices.fr" always_refuse
 local-zone: "edenredsolutions.fr" always_refuse
 local-zone: "edenredsupport.fr" always_refuse
+local-zone: "edentech-handel.com" always_refuse
 local-zone: "edepadadntinbup.tk" always_refuse
 local-zone: "ederazehujom.tk" always_refuse
 local-zone: "edersulymi.ga" always_refuse
@@ -135650,6 +135647,7 @@ local-zone: "finanzplanungwittenberg.com" always_refuse
 local-zone: "finaqimumevi.cf" always_refuse
 local-zone: "finaretermuder.ga" always_refuse
 local-zone: "finarte.es" always_refuse
+local-zone: "finasport.de" always_refuse
 local-zone: "finate.xyz" always_refuse
 local-zone: "finauact.my.id" always_refuse
 local-zone: "finaurex.com" always_refuse
@@ -145379,7 +145377,6 @@ local-zone: "gaborberlin.com" always_refuse
 local-zone: "gaborchaussure.fr" always_refuse
 local-zone: "gaborparis.fr" always_refuse
 local-zone: "gaborsfrance.fr" always_refuse
-local-zone: "gaborshoesoutlet.shop" always_refuse
 local-zone: "gaborsverige.com" always_refuse
 local-zone: "gaboumodescdi.ml" always_refuse
 local-zone: "gabpectkefi.ml" always_refuse
@@ -147819,6 +147816,7 @@ local-zone: "geldehoochersi.tk" always_refuse
 local-zone: "geldermans.com" always_refuse
 local-zone: "geldertchartiri.ga" always_refuse
 local-zone: "geldgapodinat.cf" always_refuse
+local-zone: "geldpro.ai" always_refuse
 local-zone: "geldrimistlatropu.cf" always_refuse
 local-zone: "geldrocwestdercomp.cf" always_refuse
 local-zone: "geldsigncarlper.ml" always_refuse
@@ -268221,7 +268219,6 @@ local-zone: "philippinesmines.net" always_refuse
 local-zone: "philippinesplant.org" always_refuse
 local-zone: "philippinevisa.com" always_refuse
 local-zone: "philippstassen.xyz" always_refuse
-local-zone: "philippsthomas.com" always_refuse
 local-zone: "philipsfrance.fr" always_refuse
 local-zone: "philldingmopbe.tk" always_refuse
 local-zone: "phillee-sports.de" always_refuse
@@ -303430,8 +303427,11 @@ local-zone: "runcrannypots.com" always_refuse
 local-zone: "runcsenlozap.tk" always_refuse
 local-zone: "rund-ums-pony-de.de" always_refuse
 local-zone: "rundegeraperde.tk" always_refuse
+local-zone: "rundfunkbeitrag-24.de" always_refuse
 local-zone: "rundfunkbeitrag-portal-online.de" always_refuse
+local-zone: "rundfunkbeitrag-service.de" always_refuse
 local-zone: "rundfunkbeitragsserviceonline.de" always_refuse
+local-zone: "rundfunkonline.de" always_refuse
 local-zone: "rundfunkportal.de" always_refuse
 local-zone: "rundiffusion.com" always_refuse
 local-zone: "rundrejser.eu" always_refuse
@@ -395896,7 +395896,6 @@ local-zone: "xxxherereal.agency" always_refuse
 local-zone: "xxxhotblog.buzz" always_refuse
 local-zone: "xxxlibz.com" always_refuse
 local-zone: "xxxlogo.dk" always_refuse
-local-zone: "xxxlutz-eu.shop" always_refuse
 local-zone: "xxxmeri.com" always_refuse
 local-zone: "xxxmessages.com" always_refuse
 local-zone: "xxxmom.webcam" always_refuse
