@@ -129873,6 +129873,7 @@ local-zone: "extradestock.fr" always_refuse
 local-zone: "extrafocal.site" always_refuse
 local-zone: "extragorabkhav.gq" always_refuse
 local-zone: "extrahealth.xyz" always_refuse
+local-zone: "extrait-infogreffe.fr" always_refuse
 local-zone: "extraits-films-x-gratuits.com" always_refuse
 local-zone: "extralangrotary.com" always_refuse
 local-zone: "extraleg.eu" always_refuse
@@ -169888,6 +169889,7 @@ local-zone: "hotmael.fr" always_refuse
 local-zone: "hotmai1.fr" always_refuse
 local-zone: "hotmaiil.fr" always_refuse
 local-zone: "hotmail.app" always_refuse
+local-zone: "hotmail.mq" always_refuse
 local-zone: "hotmail.yt" always_refuse
 local-zone: "hotmailf.fr" always_refuse
 local-zone: "hotmailfrance.fr" always_refuse
@@ -203157,6 +203159,7 @@ local-zone: "lapmawesdabi.cf" always_refuse
 local-zone: "lapmebodu.tk" always_refuse
 local-zone: "lapniatedwest.ga" always_refuse
 local-zone: "lapojeffmabdi.ml" always_refuse
+local-zone: "lapooste.fr" always_refuse
 local-zone: "lapopatuve.ga" always_refuse
 local-zone: "lapopduenosoft.ga" always_refuse
 local-zone: "laporecrejumbccer.cf" always_refuse
@@ -235937,6 +235940,7 @@ local-zone: "my-notification-prime.fr" always_refuse
 local-zone: "my-onlinesexfinders2.com" always_refuse
 local-zone: "my-pack-prime.fr" always_refuse
 local-zone: "my-package-prime.fr" always_refuse
+local-zone: "my-peptide.fr" always_refuse
 local-zone: "my-play-prime.fr" always_refuse
 local-zone: "my-premium-prime.fr" always_refuse
 local-zone: "my-prime.fr" always_refuse
@@ -255394,6 +255398,7 @@ local-zone: "onlyspins1.fr" always_refuse
 local-zone: "onlyspins2.fr" always_refuse
 local-zone: "onlyspins7.fr" always_refuse
 local-zone: "onlyspinscasino-fr.fr" always_refuse
+local-zone: "onlyspinscasino.fr" always_refuse
 local-zone: "onlyspinscassino-fr.fr" always_refuse
 local-zone: "onlyspinsfr.fr" always_refuse
 local-zone: "onlyspinss-fr.fr" always_refuse
@@ -295136,6 +295141,7 @@ local-zone: "reprinade.tk" always_refuse
 local-zone: "reproachoctavian.com" always_refuse
 local-zone: "reproduced.xyz" always_refuse
 local-zone: "reproduction-enligne.fr" always_refuse
+local-zone: "reproglivraison.fr" always_refuse
 local-zone: "reprogram-colis.fr" always_refuse
 local-zone: "reprogramation-parcel.fr" always_refuse
 local-zone: "reprogrammation-colis.fr" always_refuse
@@ -325591,7 +325597,6 @@ local-zone: "stableai.art" always_refuse
 local-zone: "stableaiprompts.com" always_refuse
 local-zone: "stablecog.com" always_refuse
 local-zone: "stabledifffusion.com" always_refuse
-local-zone: "stablediffusion.bl" always_refuse
 local-zone: "stablediffusion.blog" always_refuse
 local-zone: "stablediffusion.fr" always_refuse
 local-zone: "stablediffusionaigenerator.com" always_refuse

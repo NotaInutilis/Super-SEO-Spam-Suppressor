@@ -129873,6 +129873,7 @@ neg {name=extradestock.fr; types=domain;}
 neg {name=extrafocal.site; types=domain;}
 neg {name=extragorabkhav.gq; types=domain;}
 neg {name=extrahealth.xyz; types=domain;}
+neg {name=extrait-infogreffe.fr; types=domain;}
 neg {name=extraits-films-x-gratuits.com; types=domain;}
 neg {name=extralangrotary.com; types=domain;}
 neg {name=extraleg.eu; types=domain;}
@@ -169888,6 +169889,7 @@ neg {name=hotmael.fr; types=domain;}
 neg {name=hotmai1.fr; types=domain;}
 neg {name=hotmaiil.fr; types=domain;}
 neg {name=hotmail.app; types=domain;}
+neg {name=hotmail.mq; types=domain;}
 neg {name=hotmail.yt; types=domain;}
 neg {name=hotmailf.fr; types=domain;}
 neg {name=hotmailfrance.fr; types=domain;}
@@ -203157,6 +203159,7 @@ neg {name=lapmawesdabi.cf; types=domain;}
 neg {name=lapmebodu.tk; types=domain;}
 neg {name=lapniatedwest.ga; types=domain;}
 neg {name=lapojeffmabdi.ml; types=domain;}
+neg {name=lapooste.fr; types=domain;}
 neg {name=lapopatuve.ga; types=domain;}
 neg {name=lapopduenosoft.ga; types=domain;}
 neg {name=laporecrejumbccer.cf; types=domain;}
@@ -235937,6 +235940,7 @@ neg {name=my-notification-prime.fr; types=domain;}
 neg {name=my-onlinesexfinders2.com; types=domain;}
 neg {name=my-pack-prime.fr; types=domain;}
 neg {name=my-package-prime.fr; types=domain;}
+neg {name=my-peptide.fr; types=domain;}
 neg {name=my-play-prime.fr; types=domain;}
 neg {name=my-premium-prime.fr; types=domain;}
 neg {name=my-prime.fr; types=domain;}
@@ -255394,6 +255398,7 @@ neg {name=onlyspins1.fr; types=domain;}
 neg {name=onlyspins2.fr; types=domain;}
 neg {name=onlyspins7.fr; types=domain;}
 neg {name=onlyspinscasino-fr.fr; types=domain;}
+neg {name=onlyspinscasino.fr; types=domain;}
 neg {name=onlyspinscassino-fr.fr; types=domain;}
 neg {name=onlyspinsfr.fr; types=domain;}
 neg {name=onlyspinss-fr.fr; types=domain;}
@@ -295136,6 +295141,7 @@ neg {name=reprinade.tk; types=domain;}
 neg {name=reproachoctavian.com; types=domain;}
 neg {name=reproduced.xyz; types=domain;}
 neg {name=reproduction-enligne.fr; types=domain;}
+neg {name=reproglivraison.fr; types=domain;}
 neg {name=reprogram-colis.fr; types=domain;}
 neg {name=reprogramation-parcel.fr; types=domain;}
 neg {name=reprogrammation-colis.fr; types=domain;}
@@ -325591,7 +325597,6 @@ neg {name=stableai.art; types=domain;}
 neg {name=stableaiprompts.com; types=domain;}
 neg {name=stablecog.com; types=domain;}
 neg {name=stabledifffusion.com; types=domain;}
-neg {name=stablediffusion.bl; types=domain;}
 neg {name=stablediffusion.blog; types=domain;}
 neg {name=stablediffusion.fr; types=domain;}
 neg {name=stablediffusionaigenerator.com; types=domain;}
